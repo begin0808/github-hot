@@ -1,34 +1,310 @@
 {
-  "lastUpdated": "2026-11-28T06:31:15.116Z",
+  "lastUpdated": "2026-12-05T06:16:10.204Z",
   "periods": {
     "week": [
       {
         "rank": 1,
-        "name": "VIctory",
-        "full_name": "Marvisak/VIctory",
-        "html_url": "https://github.com/Marvisak/VIctory",
-        "description": "An attempt at running GTA VI on PC",
-        "stargazers_count": 13877,
+        "name": "forma",
+        "full_name": "wrong-nebula/forma",
+        "html_url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stargazers_count": 8100,
         "language": "Rust",
         "owner": {
-          "login": "Marvisak",
-          "avatar_url": "https://avatars.githubusercontent.com/u/60314886?v=4"
+          "login": "wrong-nebula",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
         },
         "license": {
           "name": "GNU General Public License v3.0",
           "spdx_id": "GPL-3.0"
         },
-        "translatedName": "VIctory",
-        "features": "Rust言語で開発された、GTA VIをPC環境で動作させることを目指すエミュレーションプロジェクトです。ゲームの互換性確保に向けた初期段階の試みとして機能しています。",
-        "applications": "GTA VIのPC版リリースに先駆けて、PC環境での動作を模索したい開発者や愛好家向けです。"
+        "translatedName": "forma (Rust製3Dモデリングエンジン)",
+        "features": "AIエージェント向けに最適化された、1.2MBの軽量な純Rust製3D B-repモデリングエンジンです。CLIおよびMCPサーバーとして動作し、Blenderのヘッドレスな代替手段を提供します。",
+        "applications": "AIを介した自動3D設計や、軽量なサーバー環境で3Dジオメトリ処理を行いたい開発者に適しています。"
       },
       {
         "rank": 2,
+        "name": "WSM",
+        "full_name": "mxhm11cr/WSM",
+        "html_url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stargazers_count": 3342,
+        "language": "C++",
+        "owner": {
+          "login": "mxhm11cr",
+          "avatar_url": "https://avatars.githubusercontent.com/u/100222176?v=4"
+        },
+        "license": null,
+        "translatedName": "WSM (Windows用macOSアプリケーション実行環境)",
+        "features": "Windowsデスクトップ上でmacOSアプリケーションを実行するためのランタイム環境です。バックグラウンド実行をサポートし、ネイティブアプリのようにウィンドウを統合して操作可能です。",
+        "applications": "Windows環境でmacOS専用のツールや生産性アプリを利用したいユーザーの利便性を向上させます。"
+      },
+      {
+        "rank": 3,
+        "name": "Reims-Go",
+        "full_name": "Nwflower/Reims-Go",
+        "html_url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "stargazers_count": 2371,
+        "language": "Go",
+        "owner": {
+          "login": "Nwflower",
+          "avatar_url": "https://avatars.githubusercontent.com/u/105714958?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "Reims-Go (GPU加速対応macOS仮想マシン)",
+        "features": "X86 Windows上で動作する、GPU加速に対応したポータブルなmacOS仮想マシンランチャーです。Go言語で実装されており、効率的な仮想化を実現します。",
+        "applications": "Windowsユーザーが仮想環境でmacOSのグラフィカルなアプリケーションや開発環境をスムーズに試用する際に役立ちます。"
+      },
+      {
+        "rank": 4,
+        "name": "VIctory-xmem",
+        "full_name": "lobomfz/VIctory-xmem",
+        "html_url": "https://github.com/lobomfz/VIctory-xmem",
+        "description": null,
+        "stargazers_count": 2134,
+        "language": "Rust",
+        "owner": {
+          "login": "lobomfz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/24996359?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "VIctory-xmem",
+        "features": "Rust言語で記述されたメモリ管理またはメモリ関連の処理を行うライブラリまたはツールです。詳細な説明は提供されていませんが、Rustの特性を活かした安全で高速なメモリ操作が期待されます。",
+        "applications": "Rustプロジェクトにおいて低レイヤーでのメモリ最適化やシステム制御が必要なケースでの利用が想定されます。"
+      },
+      {
+        "rank": 5,
+        "name": "Lyra",
+        "full_name": "luka0x12/Lyra",
+        "html_url": "https://github.com/luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "stargazers_count": 1474,
+        "language": "Python",
+        "owner": {
+          "login": "luka0x12",
+          "avatar_url": "https://avatars.githubusercontent.com/u/218414541?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "Lyra (小規模言語モデル学習パイプライン)",
+        "features": "RTX 3060 Ti単体で学習可能な、326MパラメーターのTransformerモデルです。事前学習からSFT、推論までの全パイプラインが含まれています。",
+        "applications": "個人や小規模チームが限られた計算リソースで独自の小規模言語モデルを構築・実験するのに最適です。"
+      },
+      {
+        "rank": 6,
+        "name": "uncensored-nsfw-ai-zh",
+        "full_name": "paipiange/uncensored-nsfw-ai-zh",
+        "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "stargazers_count": 1228,
+        "language": "HTML",
+        "owner": {
+          "login": "paipiange",
+          "avatar_url": "https://avatars.githubusercontent.com/u/133310917?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "uncensored-nsfw-ai-zh (NSFW AIツールカタログ)",
+        "features": "無修正のNSFW AI画像および動画生成ツールを集約したキュレーションプロジェクトです。54種類のツールと8種類のモデルチュートリアルが中国語で解説されています。",
+        "applications": "制限のないAIコンテンツ制作環境を探しているクリエイターが、ツール選定や学習リソースを見つけるために使用されます。"
+      },
+      {
+        "rank": 7,
+        "name": "ebti",
+        "full_name": "Wangdev0/ebti",
+        "html_url": "https://github.com/Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "stargazers_count": 1161,
+        "language": "TypeScript",
+        "owner": {
+          "login": "Wangdev0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/289119674?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "ebti (オープンソース市場イベントエンジン)",
+        "features": "SolanaやRobinhood Chainなどの異なる市場データを統一形式のイベントレコードに変換するエンジンです。誰が、何を、いつ、どのように操作したかを証明とともに記録します。",
+        "applications": "暗号資産や金融市場における取引データの追跡や監査、再現性の確保が必要なシステム開発に有用です。"
+      },
+      {
+        "rank": 8,
+        "name": "kstuff-ng",
+        "full_name": "EchoStretch/kstuff-ng",
+        "html_url": "https://github.com/EchoStretch/kstuff-ng",
+        "description": null,
+        "stargazers_count": 1123,
+        "language": "C",
+        "owner": {
+          "login": "EchoStretch",
+          "avatar_url": "https://avatars.githubusercontent.com/u/98502641?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "kstuff-ng",
+        "features": "C言語で実装されたユーティリティツールです。具体的な機能説明は不足していますが、ハードウェアやカーネルに近いレベルでのシステム操作を行うためのツールである可能性があります。",
+        "applications": "特定のシステム解析や低レベルでのカスタマイズを必要とする技術者向けのツールです。"
+      },
+      {
+        "rank": 9,
+        "name": "cpui",
+        "full_name": "DEEIX-AI/cpui",
+        "html_url": "https://github.com/DEEIX-AI/cpui",
+        "description": "Native desktop apps in Rust, rendered on the CPU.",
+        "stargazers_count": 1074,
+        "language": "Rust",
+        "owner": {
+          "login": "DEEIX-AI",
+          "avatar_url": "https://avatars.githubusercontent.com/u/282221413?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "cpui (CPUレンダリング・デスクトップアプリフレームワーク)",
+        "features": "Rustでネイティブデスクトップアプリケーションを開発するためのフレームワークです。UIのレンダリングをすべてCPU上で行う設計が特徴です。",
+        "applications": "GPU依存を避け、クロスプラットフォームで安定したUI表示を行いたい軽量アプリの開発に活用できます。"
+      },
+      {
+        "rank": 10,
+        "name": "fuck_baidunetdisk",
+        "full_name": "Futureppo/fuck_baidunetdisk",
+        "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+        "description": "去你妈的限速，百度网盘不限速下载！",
+        "stargazers_count": 976,
+        "language": "Go",
+        "owner": {
+          "login": "Futureppo",
+          "avatar_url": "https://avatars.githubusercontent.com/u/180109455?v=4"
+        },
+        "license": {
+          "name": "Other",
+          "spdx_id": "NOASSERTION"
+        },
+        "translatedName": "fuck_baidunetdisk (百度網盤速度制限解除ツール)",
+        "features": "百度網盤（Baidu Netdisk）のダウンロード速度制限を回避するためのツールです。Go言語で実装されており、快適なファイルダウンロード体験を提供します。",
+        "applications": "百度網盤の有料プランに加入せず、大容量ファイルを高速にダウンロードしたいユーザーにとって非常に実用的です。"
+      },
+      {
+        "rank": 11,
+        "name": "MiniMax-M4",
+        "full_name": "MiniMax-AI/MiniMax-M4",
+        "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "description": null,
+        "stargazers_count": 940,
+        "language": null,
+        "owner": {
+          "login": "MiniMax-AI",
+          "avatar_url": "https://avatars.githubusercontent.com/u/194880281?v=4"
+        },
+        "license": null,
+        "translatedName": "MiniMax-M4",
+        "features": "MiniMax-AIによる次世代のモデルリソースまたはプロジェクトです。公式な詳細説明は現在公開されていませんが、AI言語モデル関連の技術と推測されます。",
+        "applications": "AI研究開発や特定の言語処理タスクへの応用が期待されるプロジェクトです。"
+      },
+      {
+        "rank": 12,
+        "name": "openaeo",
+        "full_name": "wespreadjam/openaeo",
+        "html_url": "https://github.com/wespreadjam/openaeo",
+        "description": null,
+        "stargazers_count": 921,
+        "language": "Python",
+        "owner": {
+          "login": "wespreadjam",
+          "avatar_url": "https://avatars.githubusercontent.com/u/227276087?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "openaeo",
+        "features": "Pythonで実装されたオープンソースプロジェクトです。現状ではプロジェクトの具体的な詳細や機能説明が提供されていません。",
+        "applications": "将来的な機能追加やドキュメント公開により、特定の自動化やデータ処理用途での活用が期待されます。"
+      }
+    ],
+    "month": [
+      {
+        "rank": 1,
+        "name": "rust-anything",
+        "full_name": "erkamyaman/rust-anything",
+        "html_url": "https://github.com/erkamyaman/rust-anything",
+        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+        "stargazers_count": 14107,
+        "language": "Rust",
+        "owner": {
+          "login": "erkamyaman",
+          "avatar_url": "https://avatars.githubusercontent.com/u/88717125?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "rust-anything",
+        "features": "既存のアプリケーションを少しずつRustで書き換えるためのフレームワークです。TypeScript、Python、Goなど主要な言語と互換性があり、書き換え前後での動作検証を自動的に行います。",
+        "applications": "コードベース全体を一度に置き換えるリスクを避け、段階的にRustへ移行したい開発者に適しています。"
+      },
+      {
+        "rank": 2,
+        "name": "phonebox",
+        "full_name": "ersinkoc/phonebox",
+        "html_url": "https://github.com/ersinkoc/phonebox",
+        "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+        "stargazers_count": 12082,
+        "language": "JavaScript",
+        "owner": {
+          "login": "ersinkoc",
+          "avatar_url": "https://avatars.githubusercontent.com/u/408479?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "phonebox",
+        "features": "古いAndroid端末をWindowsやLinux、macOSのカスタマイズ可能な操作パネルに変えるツールです。AIコーディング補助やシステムモニタリングなど124種類のウィジェットを備え、Wi-FiやUSBで接続可能です。",
+        "applications": "デスク周りの生産性を向上させたい人や、余っているAndroid端末を有効活用したいユーザーに最適です。"
+      },
+      {
+        "rank": 3,
+        "name": "GestaltX",
+        "full_name": "huami1314/GestaltX",
+        "html_url": "https://github.com/huami1314/GestaltX",
+        "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+        "stargazers_count": 9323,
+        "language": "Swift",
+        "owner": {
+          "login": "huami1314",
+          "avatar_url": "https://avatars.githubusercontent.com/u/99124359?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "GestaltX",
+        "features": "iOS 27.x向けのMobileGestaltエディタで、地域コードの調整やデバイスプリセットの設定、バックアップ機能を提供します。デバイスの内部プロパティを細かく制御可能です。",
+        "applications": "iOS開発者やデバイスの挙動を深くカスタマイズしたい上級ユーザー向けのツールです。"
+      },
+      {
+        "rank": 4,
         "name": "portwatch-vi",
         "full_name": "4lwayz/portwatch-vi",
         "html_url": "https://github.com/4lwayz/portwatch-vi",
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-        "stargazers_count": 6870,
+        "stargazers_count": 8481,
         "language": "JavaScript",
         "owner": {
           "login": "4lwayz",
@@ -36,116 +312,156 @@
         },
         "license": null,
         "translatedName": "portwatch-vi",
-        "features": "GTA VIのPC版移植やエミュレーションの進行状況を追跡するライブトラッカーです。コミュニティによるリコンパイルやエミュレーションの進捗を毎日更新して提供します。",
-        "applications": "GTA VIのPC移植プロジェクトの現状を把握したいユーザーにとって、最も効率的な情報源となります。"
+        "features": "GTA VIのPC版移植に向けたコミュニティの解析やエミュレーション状況をリアルタイムで追跡するトラッカーです。毎日更新され、開発進捗を可視化します。",
+        "applications": "GTA VIのPC版リリースを心待ちにしているゲーマーや、プロジェクトの進捗に関心がある技術者向けです。"
       },
       {
-        "rank": 3,
+        "rank": 5,
+        "name": "forma",
+        "full_name": "wrong-nebula/forma",
+        "html_url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stargazers_count": 8100,
+        "language": "Rust",
+        "owner": {
+          "login": "wrong-nebula",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "forma",
+        "features": "AIエージェント用に設計された1.2MBの軽量な純Rust製3Dモデリングエンジンです。B-rep（境界表現）モデルを扱い、CLIやMCPサーバーとして動作します。",
+        "applications": "AIを介してプログラム的に3Dモデルを生成・操作したいアプリケーションや自動化パイプラインに最適です。"
+      },
+      {
+        "rank": 6,
+        "name": "ung220z-tool",
+        "full_name": "Hut-hzf/ung220z-tool",
+        "html_url": "https://github.com/Hut-hzf/ung220z-tool",
+        "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+        "stargazers_count": 7297,
+        "language": "Python",
+        "owner": {
+          "login": "Hut-hzf",
+          "avatar_url": "https://avatars.githubusercontent.com/u/192405006?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "ung220z-tool",
+        "features": "UNG220Zをはじめ、複数の主要メーカーのルーターやモデムに対応した認証情報抽出ツールです。固件（ファームウェア）の解析やトラブルシューティングを支援します。",
+        "applications": "管理パスワードを紛失した際や、ネットワーク機器の設定を自身で管理・移行したい場合に便利です。"
+      },
+      {
+        "rank": 7,
+        "name": "nvdriver",
+        "full_name": "nvdriver/nvdriver",
+        "html_url": "https://github.com/nvdriver/nvdriver",
+        "description": null,
+        "stargazers_count": 6706,
+        "language": "Rust",
+        "owner": {
+          "login": "nvdriver",
+          "avatar_url": "https://avatars.githubusercontent.com/u/364642596?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "nvdriver",
+        "features": "Rust言語で記述されたNVIDIAグラフィックスカード向けのドライバ開発プロジェクトです。ハードウェアレベルの制御をRustの安全性と共に行うことを目指しています。",
+        "applications": "オープンソースのドライバ開発や、Rustによる低レベルなOSカーネル付近の開発に興味があるエンジニア向けです。"
+      },
+      {
+        "rank": 8,
         "name": "fast-anything",
         "full_name": "EL4CTEO/fast-anything",
         "html_url": "https://github.com/EL4CTEO/fast-anything",
         "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-        "stargazers_count": 4524,
+        "stargazers_count": 6513,
         "language": "Rust",
         "owner": {
           "login": "EL4CTEO",
           "avatar_url": "https://avatars.githubusercontent.com/u/215285446?v=4"
         },
         "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "fast-anything",
-        "features": "アプリケーション全体をRustに書き換えるのではなく、ボトルネックとなっているホット関数のみを抽出してRustへ移植する支援ツールです。PythonやJS、Javaなど多様な言語に対応しています。",
-        "applications": "既存システムのパフォーマンスを劇的に改善したいエンジニアが、低コストで最適化を行う際に最適です。"
-      },
-      {
-        "rank": 4,
-        "name": "VIctory-NVIDIA",
-        "full_name": "trustno1-coder/VIctory-NVIDIA",
-        "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-        "stargazers_count": 4204,
-        "language": "Rust",
-        "owner": {
-          "login": "trustno1-coder",
-          "avatar_url": "https://avatars.githubusercontent.com/u/361337194?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "VIctory-NVIDIA",
-        "features": "NVIDIA RTXカード向けに最適化されたXbox Series互換レイヤーです。DLSSやフレーム生成をサポートし、専用のステータスパネルや設定メニューを備えています。",
-        "applications": "最新のRTXグラフィックスカード環境で、Xbox用タイトルを高いフレームレートで快適にプレイしたいユーザーに適しています。"
-      },
-      {
-        "rank": 5,
-        "name": "victory-fork",
-        "full_name": "fxceless/victory-fork",
-        "html_url": "https://github.com/fxceless/victory-fork",
-        "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-        "stargazers_count": 3366,
-        "language": "Rust",
-        "owner": {
-          "login": "fxceless",
-          "avatar_url": "https://avatars.githubusercontent.com/u/36782933?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "victory-fork",
-        "features": "VIctoryプロジェクトのフォーク版であり、Xbox Series向けタイトルをWindows PC上でレンダリングおよび実行するための実験的実装です。",
-        "applications": "クロスプラットフォームでのゲーム実行技術に興味がある開発者が、移植プロセスの研究や検証を行うのに役立ちます。"
-      },
-      {
-        "rank": 6,
-        "name": "mandy",
-        "full_name": "ProjectLeonida/mandy",
-        "html_url": "https://github.com/ProjectLeonida/mandy",
-        "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-        "stargazers_count": 2999,
-        "language": "Python",
-        "owner": {
-          "login": "ProjectLeonida",
-          "avatar_url": "https://avatars.githubusercontent.com/u/360438810?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "mandy",
-        "features": "XboxタイトルをPCで動作させるためのインターフェースである「Leonida」の発展版です。ゲーム移植層の継続的な開発と機能拡張を目的としています。",
-        "applications": "XboxからPCへのタイトル移植技術を追及し、より安定した実行環境を構築したいプロジェクト関係者に適しています。"
-      },
-      {
-        "rank": 7,
-        "name": "opengame",
-        "full_name": "nexu-io/opengame",
-        "html_url": "https://github.com/nexu-io/opengame",
-        "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-        "stargazers_count": 2459,
-        "language": "TypeScript",
-        "owner": {
-          "login": "nexu-io",
-          "avatar_url": "https://avatars.githubusercontent.com/u/263625318?v=4"
-        },
-        "license": {
           "name": "Apache License 2.0",
           "spdx_id": "Apache-2.0"
         },
-        "translatedName": "opengame (AIゲーム制作エージェント)",
-        "features": "UnityやUnreal EngineのようなAIエージェント向けプラットフォームで、100以上のゲームをリミックス可能です。ClaudeやDeepSeek等のAIを活用してフルスタックのゲーム制作を支援します。",
-        "applications": "個人のゲーム開発者が、AIを駆使してTikTokやTelegramなどのプラットフォーム向けに迅速にゲームを公開する際に役立ちます。"
+        "translatedName": "fast-anything",
+        "features": "アプリケーション全体を書き換えるのではなく、プロファイリングで特定したパフォーマンスのボトルネックとなる5%のコードのみをRustに移植します。移植前後で同じ動作をすることを証明する機能を含みます。",
+        "applications": "既存のアプリケーションの実行速度を効率的かつ安全に向上させたい開発者に適しています。"
       },
       {
-        "rank": 8,
+        "rank": 9,
+        "name": "unkernel",
+        "full_name": "pithings/unkernel",
+        "html_url": "https://github.com/pithings/unkernel",
+        "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+        "stargazers_count": 6355,
+        "language": "TypeScript",
+        "owner": {
+          "login": "pithings",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263128954?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v2.0",
+          "spdx_id": "GPL-2.0"
+        },
+        "translatedName": "unkernel",
+        "features": "WebAssemblyにコンパイルされた実用的なLinuxカーネルであり、ブラウザやWeb環境でシェルを即座に起動できます。非常に高速なブート性能が特徴です。",
+        "applications": "Web上でのデモや、軽量な仮想化環境をブラウザ内で構築したい用途に最適です。"
+      },
+      {
+        "rank": 10,
+        "name": "Wireless-Device-Battery-Monitor",
+        "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+        "html_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+        "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+        "stargazers_count": 6263,
+        "language": "C++",
+        "owner": {
+          "login": "krisgfx9",
+          "avatar_url": "https://avatars.githubusercontent.com/u/85200472?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "Wireless-Device-Battery-Monitor",
+        "features": "Windowsのタスクバーからマウスやキーボードなどの無線デバイスのバッテリー残量を一括確認できる軽量なアプリです。メーカー独自の重いソフトウェアをインストールする必要がありません。",
+        "applications": "複数のメーカーの無線デバイスをPCに接続し、バッテリーを一元管理したいユーザーに最適です。"
+      },
+      {
+        "rank": 11,
+        "name": "linger",
+        "full_name": "simplexai-labs/linger",
+        "html_url": "https://github.com/simplexai-labs/linger",
+        "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+        "stargazers_count": 6126,
+        "language": "TypeScript",
+        "owner": {
+          "login": "simplexai-labs",
+          "avatar_url": "https://avatars.githubusercontent.com/u/257494383?v=4"
+        },
+        "license": {
+          "name": "Other",
+          "spdx_id": "NOASSERTION"
+        },
+        "translatedName": "linger",
+        "features": "PC上で完全に動作するオープンソースのパーソナルAIエージェントです。効率的なモデル設計により、ローカル環境でも強力なAIを手軽に利用できるようにしています。",
+        "applications": "プライバシーを重視し、外部のクラウドサービスに依存せず自分のPC内でAIを活用したいユーザー向けです。"
+      },
+      {
+        "rank": 12,
         "name": "llm.asm",
         "full_name": "alesha-pro/llm.asm",
         "html_url": "https://github.com/alesha-pro/llm.asm",
-        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-        "stargazers_count": 2346,
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "stargazers_count": 5887,
         "language": "Assembly",
         "owner": {
           "login": "alesha-pro",
@@ -156,327 +472,8 @@
           "spdx_id": "MIT"
         },
         "translatedName": "llm.asm",
-        "features": "完全にx86-64 NASMアセンブリのみで記述された、軽量LLM推論エンジンおよびOS、GPTトレーナーです。外部依存関係を一切持たず、極めて高いコンパクトさを実現しています。",
-        "applications": "低レイヤーのシステムプログラミングや、極限環境でのAI推論技術を研究したいエンジニアに最適です。"
-      },
-      {
-        "rank": 9,
-        "name": "nospeaker",
-        "full_name": "os6/nospeaker",
-        "html_url": "https://github.com/os6/nospeaker",
-        "description": "make your macbook's trackpad talk using its haptic motor",
-        "stargazers_count": 1997,
-        "language": "Swift",
-        "owner": {
-          "login": "os6",
-          "avatar_url": "https://avatars.githubusercontent.com/u/239950?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "nospeaker",
-        "features": "MacBookのトラックパッドが持つハプティックモーターを振動させ、音声出力デバイスとして機能させるユニークなツールです。",
-        "applications": "ハードウェアの限界を試したい開発者や、物理的なハプティクスフィードバックの新しい活用方法を模索する方に適しています。"
-      },
-      {
-        "rank": 10,
-        "name": "Reloc",
-        "full_name": "Reukix/Reloc",
-        "html_url": "https://github.com/Reukix/Reloc",
-        "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-        "stargazers_count": 1859,
-        "language": "Swift",
-        "owner": {
-          "login": "Reukix",
-          "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4"
-        },
-        "license": {
-          "name": "GNU Affero General Public License v3.0",
-          "spdx_id": "AGPL-3.0"
-        },
-        "translatedName": "Reloc",
-        "features": "iAP2やMFiプロトコルを介し、iOSデバイスに対してローカルループバックで位置情報をシミュレートするツールです。アクセサリレベルでの位置情報エミュレーションを可能にします。",
-        "applications": "位置情報を利用するiOSアプリの開発において、精度の高いテスト環境を構築したいエンジニア向けです。"
-      },
-      {
-        "rank": 11,
-        "name": "xbox-emulator",
-        "full_name": "omonkeyz/xbox-emulator",
-        "html_url": "https://github.com/omonkeyz/xbox-emulator",
-        "description": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
-        "stargazers_count": 1848,
-        "language": "Rust",
-        "owner": {
-          "login": "omonkeyz",
-          "avatar_url": "https://avatars.githubusercontent.com/u/246595960?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "xbox-emulator",
-        "features": "TomBoxやrage9を活用し、Xbox Series X|S用ビルドをPC環境で動かすための進捗メモと研究プロジェクトです。",
-        "applications": "次世代コンソールゲームの内部構造やエミュレーション技術に興味がある技術者にとって有益な資料となります。"
-      },
-      {
-        "rank": 12,
-        "name": "g1-acq",
-        "full_name": "crhywun/g1-acq",
-        "html_url": "https://github.com/crhywun/g1-acq",
-        "description": null,
-        "stargazers_count": 1815,
-        "language": "JavaScript",
-        "owner": {
-          "login": "crhywun",
-          "avatar_url": "https://avatars.githubusercontent.com/u/38809664?v=4"
-        },
-        "license": null,
-        "translatedName": "g1-acq",
-        "features": "JavaScriptで実装されたデータ取得系のプロジェクトです。詳細な説明はありませんが、特定のリソースや情報を収集・管理するためのツールと推測されます。",
-        "applications": "JavaScriptを用いた自動データ取得や情報収集の仕組みを構築・利用したいユーザー向けです。"
-      }
-    ],
-    "month": [
-      {
-        "rank": 1,
-        "name": "craft-anything",
-        "full_name": "storytold/craft-anything",
-        "html_url": "https://github.com/storytold/craft-anything",
-        "description": "Craft Anything: understand how any software works, and craft your own.",
-        "stargazers_count": 44829,
-        "language": "Rust",
-        "owner": {
-          "login": "storytold",
-          "avatar_url": "https://avatars.githubusercontent.com/u/76897702?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "craft-anything",
-        "features": "ソフトウェアの内部構造を理解し、独自の機能を作成することを支援するツールです。Rustで構築されており、学習と拡張性に重点を置いています。",
-        "applications": "ソフトウェア開発者やリバースエンジニアリングに興味がある人が、既存システムの仕組みを解明して応用するために活用できます。"
-      },
-      {
-        "rank": 2,
-        "name": "dsh-superagent-prototype",
-        "full_name": "deepseek-ai/dsh-superagent-prototype",
-        "html_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-        "description": "Towards a More Autonomous Agent System",
-        "stargazers_count": 24755,
-        "language": "TypeScript",
-        "owner": {
-          "login": "deepseek-ai",
-          "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "dsh-superagent-prototype",
-        "features": "より自律的なエージェントシステムの構築を目指したプロトタイププロジェクトです。TypeScriptで記述されており、高度な自動化を目指しています。",
-        "applications": "AIエージェントの開発者や、複雑なタスクを自動化したい研究者が、次世代エージェントのアーキテクチャを探索するために使用できます。"
-      },
-      {
-        "rank": 3,
-        "name": "unslop",
-        "full_name": "heydamir/unslop",
-        "html_url": "https://github.com/heydamir/unslop",
-        "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-        "stargazers_count": 22724,
-        "language": "JavaScript",
-        "owner": {
-          "login": "heydamir",
-          "avatar_url": "https://avatars.githubusercontent.com/u/97800728?v=4"
-        },
-        "license": {
-          "name": "Creative Commons Attribution 4.0 International",
-          "spdx_id": "CC-BY-4.0"
-        },
-        "translatedName": "unslop",
-        "features": "Claudeスキルを活用し、AIが生成したような無機質なUIを、デザイン性の高いインターフェースへと変換します。コードの見た目を改善することに特化しています。",
-        "applications": "AI生成されたダッシュボードやプロトタイプを、実用的な製品デザインに仕上げたいフロントエンドエンジニアやデザイナーに最適です。"
-      },
-      {
-        "rank": 4,
-        "name": "misterdownloadmanager",
-        "full_name": "anefzaoui/misterdownloadmanager",
-        "html_url": "https://github.com/anefzaoui/misterdownloadmanager",
-        "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-        "stargazers_count": 19036,
-        "language": "Rust",
-        "owner": {
-          "login": "anefzaoui",
-          "avatar_url": "https://avatars.githubusercontent.com/u/1832078?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "misterdownloadmanager",
-        "features": "Rustでゼロから設計された、Windows、Mac、Linux対応のオープンソース・ダウンロードマネージャーです。クリーンな実装と高いパフォーマンスが特徴です。",
-        "applications": "安定した動作とクロスプラットフォーム対応を求めるユーザーが、ファイルを効率的に管理するために利用できます。"
-      },
-      {
-        "rank": 5,
-        "name": "kiri",
-        "full_name": "libracoder/kiri",
-        "html_url": "https://github.com/libracoder/kiri",
-        "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-        "stargazers_count": 14073,
-        "language": "Rust",
-        "owner": {
-          "login": "libracoder",
-          "avatar_url": "https://avatars.githubusercontent.com/u/32944039?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "kiri",
-        "features": "軽量かつ高速なコンテナランタイムで、macOS、Windows、Linuxをサポートしています。Ngrokの無料代替機能が組み込まれています。",
-        "applications": "開発環境でのコンテナ運用の効率化や、手軽な外部公開用トンネリングツールを求めているエンジニアに役立ちます。"
-      },
-      {
-        "rank": 6,
-        "name": "rea-video",
-        "full_name": "JuneYaooo/rea-video",
-        "html_url": "https://github.com/JuneYaooo/rea-video",
-        "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-        "stargazers_count": 14046,
-        "language": "Python",
-        "owner": {
-          "login": "JuneYaooo",
-          "avatar_url": "https://avatars.githubusercontent.com/u/60815510?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "rea-video",
-        "features": "動画をショットごとに分解し、撮影、AI生成、コード生成といった作成手法を特定します。その結果をVIDEO.md形式で出力し、再現方法も提示します。",
-        "applications": "動画クリエイターや映像研究者が、既存の動画の制作プロセスを解析し、自身の作品制作の参考にしたい場合に最適です。"
-      },
-      {
-        "rank": 7,
-        "name": "VIctory",
-        "full_name": "Marvisak/VIctory",
-        "html_url": "https://github.com/Marvisak/VIctory",
-        "description": "An attempt at running GTA VI on PC",
-        "stargazers_count": 13877,
-        "language": "Rust",
-        "owner": {
-          "login": "Marvisak",
-          "avatar_url": "https://avatars.githubusercontent.com/u/60314886?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "VIctory",
-        "features": "PC上でGTA VIを動作させることを目的とした実験的なプロジェクトです。Rustを活用し、低レイヤーからのアプローチを試みています。",
-        "applications": "エミュレーション技術の研究者や、PC環境でのゲーム移植に関心がある開発者が、技術的挑戦として活用します。"
-      },
-      {
-        "rank": 8,
-        "name": "HGhub",
-        "full_name": "Minireel/HGhub",
-        "html_url": "https://github.com/Minireel/HGhub",
-        "description": "Plug-in media player",
-        "stargazers_count": 12271,
-        "language": "Rust",
-        "owner": {
-          "login": "Minireel",
-          "avatar_url": "https://avatars.githubusercontent.com/u/328980256?v=4"
-        },
-        "license": {
-          "name": "Other",
-          "spdx_id": "NOASSERTION"
-        },
-        "translatedName": "HGhub",
-        "features": "プラグインベースの拡張性に優れたメディアプレイヤーです。Rustで開発されており、柔軟なカスタマイズが可能です。",
-        "applications": "自分好みに機能を拡張できるメディアプレイヤーを求めているユーザーや、メディア関連アプリケーションの開発者に適しています。"
-      },
-      {
-        "rank": 9,
-        "name": "agent_skills",
-        "full_name": "janestreet/agent_skills",
-        "html_url": "https://github.com/janestreet/agent_skills",
-        "description": "Agent skills",
-        "stargazers_count": 12085,
-        "language": null,
-        "owner": {
-          "login": "janestreet",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3384712?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "agent_skills",
-        "features": "AIエージェントが実行可能なスキルのコレクションです。タスク実行を最適化するための機能セットを提供します。",
-        "applications": "AIエージェントの機能を拡張したり、特定の自動化タスクを実装したいAIエンジニアが利用できます。"
-      },
-      {
-        "rank": 10,
-        "name": "rust-anything",
-        "full_name": "erkamyaman/rust-anything",
-        "html_url": "https://github.com/erkamyaman/rust-anything",
-        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-        "stargazers_count": 10877,
-        "language": "Rust",
-        "owner": {
-          "login": "erkamyaman",
-          "avatar_url": "https://avatars.githubusercontent.com/u/88717125?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "rust-anything",
-        "features": "TypeScriptやPythonなど様々な言語で書かれたアプリを、段階的にRustへ書き換えるための支援ツールです。書き換えの各ステップで元のコードと挙動が一致するか検証可能です。",
-        "applications": "既存のアプリケーションのパフォーマンスや安全性を向上させるために、Rustへの移行を計画しているチームに最適です。"
-      },
-      {
-        "rank": 11,
-        "name": "Lichii",
-        "full_name": "zortos293/Lichii",
-        "html_url": "https://github.com/zortos293/Lichii",
-        "description": "VERY experimental Nintendo Switch 2 emulator",
-        "stargazers_count": 10385,
-        "language": "C++",
-        "owner": {
-          "login": "zortos293",
-          "avatar_url": "https://avatars.githubusercontent.com/u/65777760?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "Lichii",
-        "features": "Nintendo Switch 2をターゲットとした、非常に実験的なエミュレータープロジェクトです。C++を使用して開発されています。",
-        "applications": "次世代コンソールのハードウェアアーキテクチャを研究したい開発者や、エミュレーション技術の進歩を追いたい層に向いています。"
-      },
-      {
-        "rank": 12,
-        "name": "Mika",
-        "full_name": "wangzan101/Mika",
-        "html_url": "https://github.com/wangzan101/Mika",
-        "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-        "stargazers_count": 10154,
-        "language": "Kotlin",
-        "owner": {
-          "login": "wangzan101",
-          "avatar_url": "https://avatars.githubusercontent.com/u/102038245?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "Mika",
-        "features": "Android端末上で動作するAIエージェントで、アプリやウェブサイトを操作してユーザーのタスクを自動実行します。デバイス内で完結するAI運用が特徴です。",
-        "applications": "スマホ操作の自動化を求める一般ユーザーや、モバイルAIエージェントの活用事例を研究したいエンジニアに適しています。"
+        "features": "UEFI上で動作するアセンブラで記述されたOSで、RTX 3090にてQwen4-35Bモデルを実行します。OSやCUDAを介さずベアメタルで動作する高度に最適化されたAI実行環境です。",
+        "applications": "AIモデルの究極の最適化や、低レイヤーなシステムプログラミングの限界に挑戦したいエンジニア向けです。"
       }
     ],
     "three_months": [
@@ -486,7 +483,7 @@
         "full_name": "Ebony-Vinyl/dsh-our-free-model",
         "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-        "stargazers_count": 89372,
+        "stargazers_count": 94339,
         "language": "JavaScript",
         "owner": {
           "login": "Ebony-Vinyl",
@@ -497,8 +494,8 @@
           "spdx_id": "NOASSERTION"
         },
         "translatedName": "dsh-our-free-model",
-        "features": "dshプラットフォーム向けのプラグインで、DeepSeek V4.1 FlashやKimi K3などの最新AIモデルを無料で利用可能です。ログインやAPIキーの取得が不要で、制限なく使い続けられます。",
-        "applications": "API料金を気にせず最新のLLMを試したいユーザーや、手軽にAI環境を構築したいエンジニアに最適です。"
+        "features": "dshプラットフォーム専用のプラグインで、DeepSeek V4.1 FlashやKimi K3といった高性能なAIモデルを制限なく無料で利用可能です。ログインやAPIキーの登録といった面倒な手続きを一切必要としません。",
+        "applications": "最新のAIモデルをコストをかけずに即座に試したいユーザーや、開発環境に素早くAIを統合したい開発者に最適です。"
       },
       {
         "rank": 2,
@@ -506,7 +503,7 @@
         "full_name": "storytold/photocraft",
         "html_url": "https://github.com/storytold/photocraft",
         "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-        "stargazers_count": 81904,
+        "stargazers_count": 83019,
         "language": "Rust",
         "owner": {
           "login": "storytold",
@@ -517,8 +514,8 @@
           "spdx_id": "Apache-2.0"
         },
         "translatedName": "photocraft",
-        "features": "Rust言語でゼロから構築されたオープンソースの画像編集ソフトウェアです。Rust特有のメモリ安全性とパフォーマンスを活かし、軽量で堅牢な動作を実現しています。",
-        "applications": "オープンソースで動作するカスタマイズ可能な画像編集ツールを求める開発者やユーザーに適しています。"
+        "features": "Rust言語でゼロから構築されたオープンソースの画像編集ソフトウェアです。Rust特有のパフォーマンスと安全性を活かした軽快な動作が特徴です。",
+        "applications": "プライバシーを重視し、外部サーバーに依存せずローカル環境で安全に画像を編集したいデザイナーやエンジニアに適しています。"
       },
       {
         "rank": 3,
@@ -526,7 +523,7 @@
         "full_name": "eternity4719/HowToLiveBetter",
         "html_url": "https://github.com/eternity4719/HowToLiveBetter",
         "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
-        "stargazers_count": 77843,
+        "stargazers_count": 78483,
         "language": "HTML",
         "owner": {
           "login": "eternity4719",
@@ -536,9 +533,9 @@
           "name": "Creative Commons Attribution 4.0 International",
           "spdx_id": "CC-BY-4.0"
         },
-        "translatedName": "HowToLiveBetter (コスパ重視の人生ガイド)",
-        "features": "長寿、健康、資産運用、法律、育児など、人生のあらゆる側面を網羅した高コスパな生活指南書です。すべての情報に学術論文や公式文書の出典が明記されており、高い信頼性を誇ります。",
-        "applications": "生活の質を向上させたい方や、科学的根拠に基づいた効率的なライフハックを探している方に推奨されます。"
+        "translatedName": "HowToLiveBetter (高性价比人生指南)",
+        "features": "長寿、資産運用、法律、キャリア、育児など、人生のあらゆる側面を網羅した高コストパフォーマンスなガイドです。すべての情報は学術論文や公的文書に基づき、コストや証拠レベルが明記されています。",
+        "applications": "信頼性の高い情報を基に、賢く効率的なライフプランを設計したいすべての人に役立ちます。"
       },
       {
         "rank": 4,
@@ -546,7 +543,7 @@
         "full_name": "Gathin23/cleanyourtv",
         "html_url": "https://github.com/Gathin23/cleanyourtv",
         "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-        "stargazers_count": 61493,
+        "stargazers_count": 63146,
         "language": "Python",
         "owner": {
           "login": "Gathin23",
@@ -557,16 +554,16 @@
           "spdx_id": "NOASSERTION"
         },
         "translatedName": "cleanyourtv",
-        "features": "Android TVやGoogle TV上の不要なプリインストールアプリをWi-Fi経由で削除できるツールです。Apple TVのようなスッキリとしたホーム画面環境を構築できます。",
-        "applications": "スマートテレビの動作を軽快にしたいユーザーや、UIをカスタマイズして自分好みのインターフェースにしたい方に最適です。"
+        "features": "Android TVやGoogle TV上の不要なプリインストールアプリを削除し、Apple TV風のすっきりとしたホーム画面を実現します。Wi-Fi経由で簡単にカスタマイズ可能です。",
+        "applications": "スマートTVの動作を高速化し、広告や不要なソフトウェアに悩まされているユーザーに推奨されます。"
       },
       {
         "rank": 5,
         "name": "Strata",
         "full_name": "Niko1221/Strata",
         "html_url": "https://github.com/Niko1221/Strata",
-        "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
-        "stargazers_count": 48781,
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "stargazers_count": 51224,
         "language": "C++",
         "owner": {
           "login": "Niko1221",
@@ -577,8 +574,8 @@
           "spdx_id": "MIT"
         },
         "translatedName": "Strata",
-        "features": "消費者向けハードウェア上でQwen3.8-Flash-Nextを動作させるための高性能な推論エンジンです。WindowsやLinuxへのワンクリックインストールに対応し、ローカル環境でOpenAI互換のAPIを提供します。",
-        "applications": "自身のPC環境で手軽に最新のAIモデルを動かしたい開発者や、プライバシーを重視するローカル推論ユーザーに活用いただけます。"
+        "features": "Intel、AMD、Nvidia、Appleなどあらゆるハードウェアで大規模AIモデルの実行を可能にする推論エンジンです。ワンクリックでインストールでき、設定の複雑さを解消します。",
+        "applications": "特定のハードウェアに縛られず、コンシューマー向けPC環境で最新のAIモデルを動かしたい開発者やAI愛好家に最適です。"
       },
       {
         "rank": 6,
@@ -586,7 +583,7 @@
         "full_name": "storytold/craft-anything",
         "html_url": "https://github.com/storytold/craft-anything",
         "description": "Craft Anything: understand how any software works, and craft your own.",
-        "stargazers_count": 44829,
+        "stargazers_count": 48768,
         "language": "Rust",
         "owner": {
           "login": "storytold",
@@ -597,8 +594,8 @@
           "spdx_id": "Apache-2.0"
         },
         "translatedName": "craft-anything",
-        "features": "あらゆるソフトウェアの内部構造を理解し、独自のツールを構築するための教育・開発支援プロジェクトです。Rustを用いてソフトウェアの仕組みを深く解明するアプローチを取っています。",
-        "applications": "既存ソフトウェアの仕組みを学び、自分自身のツールを開発したいプログラマーや学習者に適しています。"
+        "features": "あらゆるソフトウェアの動作原理を深く理解し、自作するための知識とツールを提供するプロジェクトです。システムの構造を学ぶための教育的なリソースが充実しています。",
+        "applications": "ソフトウェアの内部構造を解析し、独自のツールやソフトウェアを開発したい学習者やエンジニア向けです。"
       },
       {
         "rank": 7,
@@ -606,7 +603,7 @@
         "full_name": "yetone/magpie",
         "html_url": "https://github.com/yetone/magpie",
         "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-        "stargazers_count": 42619,
+        "stargazers_count": 45804,
         "language": "Go",
         "owner": {
           "login": "yetone",
@@ -617,36 +614,16 @@
           "spdx_id": "MIT"
         },
         "translatedName": "magpie",
-        "features": "Claude、ChatGPT、Copilotなどの複数の有料プランを統合管理できるツールです。一つのサービスが制限に達しても自動的に別のプランへ切り替わるため、中断のないAI利用が可能です。",
-        "applications": "複数のAIサービスを契約しているパワーユーザーや、開発中にAPI制限を回避して作業を継続したいエンジニアに役立ちます。"
+        "features": "Claude、ChatGPT、Copilotなど複数のAIサービスを一つのプールとして管理し、自動で切り替えて利用可能にします。一つのサービスが制限に達しても、別のAIが即座に引き継ぐため中断がありません。",
+        "applications": "複数のAIサブスクリプションを効率的に運用したいパワーユーザーや、開発ツールでのAPI制限を回避したい方に適しています。"
       },
       {
         "rank": 8,
-        "name": "laya",
-        "full_name": "NandhaKishorM/laya",
-        "html_url": "https://github.com/NandhaKishorM/laya",
-        "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
-        "stargazers_count": 36023,
-        "language": "Python",
-        "owner": {
-          "login": "NandhaKishorM",
-          "avatar_url": "https://avatars.githubusercontent.com/u/48623612?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "laya",
-        "features": "非自己回帰型のシステム1意思決定エンジンであり、単一のフォワードパスで迅速な判断を下せます。100以上の言語に対応し、リクエストごとに最適なチェックポイントを自動選択するルーティング機能を備えています。",
-        "applications": "大規模なテキスト処理において、低レイテンシで高度な意思決定を自動化したいシステム開発者に適しています。"
-      },
-      {
-        "rank": 9,
         "name": "dsh-Go",
         "full_name": "ccch1mneyyy/dsh-Go",
         "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
         "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-        "stargazers_count": 33485,
+        "stargazers_count": 38372,
         "language": "Dart",
         "owner": {
           "login": "ccch1mneyyy",
@@ -657,8 +634,28 @@
           "spdx_id": "AGPL-3.0"
         },
         "translatedName": "dsh-Go",
-        "features": "DeepSeekをモバイル端末へ持ち運ぶためのツールであり、スマホ上でのネイティブ実行が可能です。さらに、PCのリモート操作機能も搭載しています。",
-        "applications": "外出先からAIの能力を活用したいユーザーや、スマホから効率的に作業環境を制御したい方に最適です。"
+        "features": "DeepSeekモデルをポケットサイズで利用できるモバイルアプリであり、スマホ本体での実行とPCの遠隔操作の両方に対応しています。いつでもどこでもAIの力を活用できます。",
+        "applications": "外出先からPC上のAIエージェントを制御したり、モバイル環境で高度なAIアシスタントをローカル運用したいユーザー向けです。"
+      },
+      {
+        "rank": 9,
+        "name": "laya",
+        "full_name": "NandhaKishorM/laya",
+        "html_url": "https://github.com/NandhaKishorM/laya",
+        "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+        "stargazers_count": 36187,
+        "language": "Python",
+        "owner": {
+          "login": "NandhaKishorM",
+          "avatar_url": "https://avatars.githubusercontent.com/u/48623612?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "laya",
+        "features": "100以上の言語に対応し、単一の推論パスで選択・採点・Yes/No判定を行う非自己回帰型の意思決定エンジンです。リクエストに応じて最適なチェックポイントを自動選択するルーティング機能を備えています。",
+        "applications": "テキスト解析の自動化や、高速かつ高精度な意思決定システムを構築したい開発者に最適です。"
       },
       {
         "rank": 10,
@@ -666,7 +663,7 @@
         "full_name": "KnifeLemon/Filee",
         "html_url": "https://github.com/KnifeLemon/Filee",
         "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-        "stargazers_count": 32020,
+        "stargazers_count": 33957,
         "language": "C#",
         "owner": {
           "login": "KnifeLemon",
@@ -677,16 +674,36 @@
           "spdx_id": "MIT"
         },
         "translatedName": "Filee",
-        "features": "263種類ものフォーマットに対応したオフライン動作のファイル変換ソフトです。ドラッグ＆ドロップで簡単に変換でき、プライバシーが保護されるためアップロードの必要がありません。",
-        "applications": "Office製品をインストールしていない環境や、セキュリティ上の理由でクラウド変換を使えないビジネスユーザーに最適です。"
+        "features": "263種類ものファイル形式をオフラインで変換可能なオープンソースのツールです。ドラッグ＆ドロップだけで操作でき、外部へのアップロードもOfficeソフトのインストールも必要ありません。",
+        "applications": "セキュリティを懸念せず、機密情報を含むドキュメントやメディアファイルをローカルで手軽に変換したいすべての人に適しています。"
       },
       {
         "rank": 11,
+        "name": "ARTEX",
+        "full_name": "BaaRai/ARTEX",
+        "html_url": "https://github.com/BaaRai/ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "stargazers_count": 32385,
+        "language": "Go",
+        "owner": {
+          "login": "BaaRai",
+          "avatar_url": "https://avatars.githubusercontent.com/u/130491490?v=4"
+        },
+        "license": {
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
+        },
+        "translatedName": "ARTEX",
+        "features": "AI自律型のペネトレーションテスト（侵入テスト）システムであり、モデルに依存せず、証拠に基づいた調査結果を提供します。コミュニティ主導で保守されている安全性の高いツールです。",
+        "applications": "セキュリティエンジニアが、効率的かつ体系的に脆弱性診断を行い、自動化されたレポートを作成する際に役立ちます。"
+      },
+      {
+        "rank": 12,
         "name": "anatomy",
         "full_name": "wheresryan22/anatomy",
         "html_url": "https://github.com/wheresryan22/anatomy",
         "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-        "stargazers_count": 29567,
+        "stargazers_count": 30451,
         "language": "JavaScript",
         "owner": {
           "login": "wheresryan22",
@@ -697,28 +714,8 @@
           "spdx_id": "MIT"
         },
         "translatedName": "anatomy",
-        "features": "現実世界の機械や複雑なシステムをアイソメトリック図で詳細に描画できるAIエージェントのスキルセットです。WebGLシェーダーや3D効果を駆使し、洗練されたSVGイラストを生成します。",
-        "applications": "技術解説図の作成が必要な技術者や、視覚的に分かりやすい資料を作りたいデザイナーに活用できます。"
-      },
-      {
-        "rank": 12,
-        "name": "DeepInfer",
-        "full_name": "deepseek-ai/DeepInfer",
-        "html_url": "https://github.com/deepseek-ai/DeepInfer",
-        "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-        "stargazers_count": 26420,
-        "language": "Python",
-        "owner": {
-          "login": "deepseek-ai",
-          "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "DeepInfer",
-        "features": "DeepSeekモデル専用に設計された高性能かつ大規模な推論フレームワークです。最適化されたアーキテクチャにより、大規模なモデル環境でも安定したパフォーマンスを提供します。",
-        "applications": "DeepSeekモデルをプロダクション環境や大規模システムに導入したいAIエンジニアやインフラ担当者に必須のツールです。"
+        "features": "実際の機械や複雑なシステムの詳細かつインタラクティブなアイソメトリック図を作成するためのエージェントスキルです。WebGLシェーダーや3D効果を適用した高品質なSVGを出力できます。",
+        "applications": "テクニカルドキュメントやマニュアル、プレゼンテーション用に機械の構造を視覚的に説明したい技術ライターやデザイナーに有用です。"
       }
     ],
     "year": [
@@ -727,8 +724,8 @@
         "name": "rea",
         "full_name": "morluto/rea",
         "html_url": "https://github.com/morluto/rea",
-        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "stargazers_count": 481376,
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+        "stargazers_count": 489772,
         "language": "TypeScript",
         "owner": {
           "login": "morluto",
@@ -738,9 +735,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "rea",
-        "features": "AIエージェントを活用して、アプリケーションの挙動からネイティブバイナリに至るまでをリバースエンジニアリングするツールです。複雑なソフトウェア構造を自動的に分析し、解明する能力を備えています。",
-        "applications": "レガシーコードの解析や、ブラックボックス化されたアプリケーションの仕様調査に役立ちます。"
+        "translatedName": "rea (リバースエンジニアリングツール)",
+        "features": "アプリケーションの挙動からネイティブバイナリまで、あらゆる対象をリバースエンジニアリングするためのツールです。複雑な解析プロセスを簡素化し、深いレベルでのコード解読を可能にします。",
+        "applications": "ソフトウェアの挙動分析やセキュリティ調査を行いたいエンジニアに最適です。"
       },
       {
         "rank": 2,
@@ -748,7 +745,7 @@
         "full_name": "mattpocock/skills",
         "html_url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "stargazers_count": 334387,
+        "stargazers_count": 339757,
         "language": "Shell",
         "owner": {
           "login": "mattpocock",
@@ -758,9 +755,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "skills",
-        "features": "熟練エンジニア向けの厳選されたエージェント用スキル集です。開発者の.agentsディレクトリに直接導入して機能を拡張できます。",
-        "applications": "AIコーディングエージェントの能力を向上させ、開発効率を最大化したいエンジニアに最適です。"
+        "translatedName": "skills (エンジニア向けスキルセット)",
+        "features": "熟練したエンジニアが必要とする実践的なスキルや設定をまとめたリポジトリです。設定ファイル（.agentsディレクトリ）を通じて、開発環境の効率を大幅に向上させます。",
+        "applications": "開発ワークフローを最適化し、AIエージェントのパフォーマンスを最大化させたい開発者向けです。"
       },
       {
         "rank": 3,
@@ -768,7 +765,7 @@
         "full_name": "affaan-m/ECC",
         "html_url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stargazers_count": 311998,
+        "stargazers_count": 316692,
         "language": "JavaScript",
         "owner": {
           "login": "affaan-m",
@@ -778,9 +775,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "ECC",
-        "features": "エージェントのパフォーマンス最適化システムであり、スキル、本能、メモリ、セキュリティ、研究重視の開発プロセスを提供します。Claude CodeやCursorなど多様なエージェントプラットフォームと統合可能です。",
-        "applications": "AI駆動の開発環境において、エージェントの推論精度や実用的な作業効率を向上させたいプロジェクトに適しています。"
+        "translatedName": "ECC (エージェント最適化システム)",
+        "features": "Claude CodeやCursor等のAIエージェント向けのパフォーマンス最適化フレームワークです。メモリ管理、セキュリティ、自律的なリサーチ能力を統合し、エージェントの推論精度を高めます。",
+        "applications": "大規模なAIコーディングプロジェクトにおいて、AIの出力精度や信頼性を向上させたい場合に適しています。"
       },
       {
         "rank": 4,
@@ -788,7 +785,7 @@
         "full_name": "deepseek-ai/deepseek-harness",
         "html_url": "https://github.com/deepseek-ai/deepseek-harness",
         "description": "DeepSeek Harness: Everything is a Plugin.",
-        "stargazers_count": 288140,
+        "stargazers_count": 291048,
         "language": "TypeScript",
         "owner": {
           "login": "deepseek-ai",
@@ -798,9 +795,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "deepseek-harness",
-        "features": "すべてをプラグインとして扱う柔軟な設計を持つDeepSeek用のフレームワークです。拡張性に優れており、必要な機能を動的に追加可能です。",
-        "applications": "DeepSeekモデルを利用した独自のAIエージェントシステムを構築し、機能を柔軟に拡張したい開発者に適しています。"
+        "translatedName": "deepseek-harness (DeepSeekプラグイン基盤)",
+        "features": "すべてをプラグインとして扱うという設計思想に基づく、DeepSeek向けの拡張フレームワークです。柔軟な機能追加とモジュール化されたシステム構成が特徴です。",
+        "applications": "DeepSeekモデルを利用して特定の機能を迅速に拡張・カスタマイズしたいプロジェクトに適しています。"
       },
       {
         "rank": 5,
@@ -808,16 +805,16 @@
         "full_name": "multica-ai/andrej-karpathy-skills",
         "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
         "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-        "stargazers_count": 236301,
+        "stargazers_count": 238600,
         "language": null,
         "owner": {
           "login": "multica-ai",
           "avatar_url": "https://avatars.githubusercontent.com/u/254743058?v=4"
         },
         "license": null,
-        "translatedName": "andrej-karpathy-skills",
-        "features": "アンドレイ・カーパシー氏のLLMコーディングにおける教訓に基づき、CLAUDE.mdを通じてAIの振る舞いを最適化します。LLMが陥りがちなコーディングの落とし穴を回避するように調整されています。",
-        "applications": "Claude Codeの出力品質を改善し、より論理的かつ正確なコード生成を行いたい場合に利用します。"
+        "translatedName": "andrej-karpathy-skills (AIコーディング最適化ガイド)",
+        "features": "Andrej Karpathyの知見に基づき、LLMが陥りやすいコーディングの落とし穴を回避するためのCLAUDE.md設定ファイルです。エージェントの行動指針を改善し、より適切なコード生成を促します。",
+        "applications": "Claude Codeを使用する際、AIの生成するコードの質を底上げしたい開発者に推奨されます。"
       },
       {
         "rank": 6,
@@ -825,7 +822,7 @@
         "full_name": "DietrichGebert/ponytail",
         "html_url": "https://github.com/DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stargazers_count": 200267,
+        "stargazers_count": 204985,
         "language": "JavaScript",
         "owner": {
           "login": "DietrichGebert",
@@ -835,9 +832,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "ponytail",
-        "features": "AIエージェントに「最も怠惰なシニア開発者」のような思考プロセスを教え込みます。書く必要のないコードは書かないという効率性を重視した設計です。",
-        "applications": "最小限のコードで最大限の機能を実現し、過剰なエンジニアリングを避けたい場合に有効です。"
+        "translatedName": "ponytail (AI思考最適化ツール)",
+        "features": "AIエージェントに「最も賢い怠け者」のような思考プロセスを教え込みます。コードを書くこと自体を最小化し、既存の資産を最大限活用する効率的なコード設計を支援します。",
+        "applications": "過剰な実装を避け、保守性の高いシンプルなコードを書かせたいチームに最適です。"
       },
       {
         "rank": 7,
@@ -845,7 +842,7 @@
         "full_name": "ultraworkers/claw-code",
         "html_url": "https://github.com/ultraworkers/claw-code",
         "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-        "stargazers_count": 194706,
+        "stargazers_count": 194648,
         "language": "Rust",
         "owner": {
           "login": "ultraworkers",
@@ -855,37 +852,17 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "claw-code",
-        "features": "Rustで構築された、人間が介在せずに自律運用されるエージェント管理型の展示プロジェクトです。Gajae-Codeを利用し、開発からメンテナンスまでを完全自動化しています。",
-        "applications": "完全自律型のAIエージェントによるソフトウェア保守や自動化システムの実験・デモンストレーションに最適です。"
+        "translatedName": "claw-code (自律型エージェント開発環境)",
+        "features": "人間の介入なしに完全に自律的に動作する、Rustベースのエージェント管理システムです。Gajae-CodeやLazyCodexを利用し、自己維持的なソフトウェア開発を実現します。",
+        "applications": "完全自動化された開発フローや長期的なコードベースのメンテナンスに関心があるエンジニア向けです。"
       },
       {
         "rank": 8,
-        "name": "ui-ux-pro-max-skill",
-        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stargazers_count": 155263,
-        "language": "Python",
-        "owner": {
-          "login": "nextlevelbuilder",
-          "avatar_url": "https://avatars.githubusercontent.com/u/246974152?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "ui-ux-pro-max-skill",
-        "features": "複数のプラットフォームでプロフェッショナルなUI/UXを構築するための設計インテリジェンスを提供します。デザインのベストプラクティスをAIが自動的に適用します。",
-        "applications": "フロントエンド開発において、一貫性のある高品質なユーザーインターフェースを迅速に構築したい場合に役立ちます。"
-      },
-      {
-        "rank": 9,
         "name": "graphify",
         "full_name": "Graphify-Labs/graphify",
         "html_url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stargazers_count": 154340,
+        "stargazers_count": 157176,
         "language": "Python",
         "owner": {
           "login": "Graphify-Labs",
@@ -895,17 +872,17 @@
           "name": "Apache License 2.0",
           "spdx_id": "Apache-2.0"
         },
-        "translatedName": "graphify",
-        "features": "ドキュメントやSQLスキーマ、コードベースをクエリ可能な知識グラフに変換します。ベクトルストアを使わず、AST解析を用いて deterministic（決定論的）な関係性を抽出します。",
-        "applications": "大規模なコードベースの構造を深く理解し、正確な検索や分析を行いたい開発者に適しています。"
+        "translatedName": "graphify (コードベース知識グラフ化)",
+        "features": "コード、SQLスキーマ、設定、ドキュメントを解析してクエリ可能なナレッジグラフを生成します。ベクトルストアを使用しない決定論的なAST解析により、正確な依存関係の追跡が可能です。",
+        "applications": "複雑なコードベースの構造を可視化し、AIによる正確なコード検索や修正を行いたい場合に有効です。"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "orca",
         "full_name": "stablyai/orca",
         "html_url": "https://github.com/stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stargazers_count": 142838,
+        "stargazers_count": 156890,
         "language": "TypeScript",
         "owner": {
           "login": "stablyai",
@@ -915,17 +892,17 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "orca",
-        "features": "自身のサブスクリプションを利用して、Claude CodeやGrokなど複数のAIボットを艦隊のように運用可能です。デスクトップからモバイル、リモート環境まで幅広く対応しています。",
-        "applications": "複数のAIツールを統合管理し、環境を問わず一貫した開発フローを維持したいエンジニアに最適です。"
+        "translatedName": "orca (AIボットフリート管理)",
+        "features": "Claude Code、Grok、Agy、Codexなどの多様なAIボットを自身のサブスクリプションで一括管理できるプラットフォームです。デスクトップやモバイル、リモート環境で柔軟に動作します。",
+        "applications": "複数のAIエージェントを効率的に使い分け、マルチプラットフォームで開発を継続したいユーザーに適しています。"
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "gstack",
         "full_name": "garrytan/gstack",
         "html_url": "https://github.com/garrytan/gstack",
-        "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
-        "stargazers_count": 142829,
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "stargazers_count": 142538,
         "language": "TypeScript",
         "owner": {
           "login": "garrytan",
@@ -935,17 +912,17 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "gstack",
-        "features": "ギャリー・タン氏の構成を模倣した、23個の厳選されたツール群です。CEO、デザイナー、エンジニアマネージャー、QAなど、開発チームの各役割をエージェントが代行します。",
-        "applications": "スタートアップの立ち上げや、少人数で大規模な開発プロジェクトを回すための包括的なエージェント環境を構築したい場合に適しています。"
+        "translatedName": "gstack (信頼性の高いAIデプロイ支援)",
+        "features": "AIが生成したコードのレビュー、品質保証、破壊的コマンドのガードレール機能を提供します。エージェント自身が証拠となる記録を残し、安全なPR作成をサポートします。",
+        "applications": "AIが書いたコードを本番環境へ安全にデプロイするための品質管理体制を構築したいチーム向けです。"
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "awesome-design-md",
         "full_name": "VoltAgent/awesome-design-md",
         "html_url": "https://github.com/VoltAgent/awesome-design-md",
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "stargazers_count": 129476,
+        "stargazers_count": 133710,
         "language": null,
         "owner": {
           "login": "VoltAgent",
@@ -955,9 +932,29 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "awesome-design-md",
-        "features": "著名なブランドのデザインシステムを分析したDESIGN.mdファイルのコレクションです。プロジェクトに導入することで、コーディングエージェントがそのブランドに合わせたUIを生成できます。",
-        "applications": "特定のデザインスタイルを再現したUIを短期間で作成し、ブランドガイドラインに準拠した開発を行う際に使用します。"
+        "translatedName": "awesome-design-md (デザインシステム分析用集)",
+        "features": "著名なブランドのデザインシステムに基づいたDESIGN.mdファイルのコレクションです。プロジェクトに追加することで、AIエージェントがそのブランドのUIデザインを忠実に再現できるようになります。",
+        "applications": "デザインの一貫性を保ちながら、AIにブランドに沿ったUIコンポーネントを生成させたいフロントエンド開発者に最適です。"
+      },
+      {
+        "rank": 12,
+        "name": "taste-skill",
+        "full_name": "Leonxlnx/taste-skill",
+        "html_url": "https://github.com/Leonxlnx/taste-skill",
+        "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+        "stargazers_count": 125686,
+        "language": "JavaScript",
+        "owner": {
+          "login": "Leonxlnx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/219127460?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "taste-skill (AI向けデザインセンス拡張)",
+        "features": "AIエージェントに「デザインセンス」を付与するためのスキルセットです。参照画像やブラウザチェックを活用することで、AI特有の無機質なデザインではなく、実用的な品質のデザインを生成します。",
+        "applications": "AI生成UIのクオリティを向上させ、より人間に近い感覚のデザインを実現したいプロジェクトに適しています。"
       }
     ],
     "audio_video": [
@@ -967,7 +964,7 @@
         "full_name": "KnifeLemon/Filee",
         "html_url": "https://github.com/KnifeLemon/Filee",
         "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
-        "stargazers_count": 32021,
+        "stargazers_count": 33957,
         "language": "C#",
         "owner": {
           "login": "KnifeLemon",
@@ -977,9 +974,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "Filee (オフラインファイル変換ツール)",
-        "features": "263種類以上のフォーマットに対応した、ドラッグ＆ドロップで動作する無料のオフラインファイル変換ツールです。Officeソフトをインストールすることなく、画像、動画、ドキュメントなど多種多様なファイルを変換できます。",
-        "applications": "プライバシーを保護しつつ、オフライン環境で迅速にファイルを変換したいビジネスパーソンや学生に最適です。"
+        "translatedName": "Filee",
+        "features": "263種類以上のファイル形式に対応した、完全にオフラインで動作するオープンソースのコンバーターです。ドラッグ＆ドロップ操作で画像やドキュメント、動画などを簡単に変換でき、外部へのアップロードも不要です。",
+        "applications": "Officeソフトウェアがインストールされていない環境で、様々なファイルを素早く変換したいユーザーに最適です。"
       },
       {
         "rank": 2,
@@ -987,7 +984,7 @@
         "full_name": "lemomo-ai/lemo-opuscar",
         "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
         "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-        "stargazers_count": 22076,
+        "stargazers_count": 25594,
         "language": "JavaScript",
         "owner": {
           "login": "lemomo-ai",
@@ -997,9 +994,9 @@
           "name": "Other",
           "spdx_id": "NOASSERTION"
         },
-        "translatedName": "lemo-opuscar (Claude Code用映像スタイルツール)",
-        "features": "Claude Code向けに開発された、99種類のプリセットスタイルを含む映像制作ツールボックスです。動画生成モデルを使用せず、コードとプロンプトのみで高品質な映像スタイルを生成します。",
-        "applications": "Claude Codeを活用して独自の映像スタイルを作成・構築したいクリエイターやエンジニアにおすすめです。"
+        "translatedName": "lemo-opuscar",
+        "features": "Claude Codeを活用し、コードベースで映画のような映像スタイルを生成できるツールキットです。99種類のプリセットスタイルを収録しており、独自のスタイルも自由に作成可能です。",
+        "applications": "動画生成モデルを使わずに、コード記述だけで高品質な映像コンテンツを作成したいクリエイターやエンジニア向けです。"
       },
       {
         "rank": 3,
@@ -1007,7 +1004,7 @@
         "full_name": "storytold/filmcraft",
         "html_url": "https://github.com/storytold/filmcraft",
         "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
-        "stargazers_count": 19136,
+        "stargazers_count": 19485,
         "language": "Rust",
         "owner": {
           "login": "storytold",
@@ -1017,9 +1014,9 @@
           "name": "Apache License 2.0",
           "spdx_id": "Apache-2.0"
         },
-        "translatedName": "filmcraft (Rust製非線形動画編集ソフト)",
-        "features": "Rust言語のみでゼロから構築された、オープンソースの非線形動画編集ソフトウェアです。Rustの高いパフォーマンスを活かし、スムーズな編集体験を提供します。",
-        "applications": "オープンソースかつ Rust で記述された、カスタマイズ可能な高性能動画編集ツールを求めている開発者に適しています。"
+        "translatedName": "filmcraft",
+        "features": "Rust言語でゼロから構築された、オープンソースのノンリニア動画編集ソフトウェアです。Rust特有のパフォーマンスを活かし、高速かつ安定した編集環境を提供します。",
+        "applications": "軽量で高性能なオープンソースの動画編集環境を求めるエンジニアや開発者に適しています。"
       },
       {
         "rank": 4,
@@ -1027,7 +1024,7 @@
         "full_name": "yihui-dev/awesome-opus5-5-videos",
         "html_url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
         "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-        "stargazers_count": 16675,
+        "stargazers_count": 17181,
         "language": null,
         "owner": {
           "login": "yihui-dev",
@@ -1037,9 +1034,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "awesome-opus5-5-videos (Claude Opus 5.5動画事例集)",
-        "features": "Claude Opus 5.5によって生成されたバイラル動画と、その生成に使用されたプロンプトをまとめたコレクションです。元の動画とライブリメイク版を並べて比較できるSkillryプラットフォームと連携しています。",
-        "applications": "最新のAI生成プロンプトの研究や、動画制作のインスピレーションを得たいクリエイターに役立ちます。"
+        "translatedName": "awesome-opus5-5-videos",
+        "features": "Claude Opus 5.5を使用して制作された話題の動画と、その生成に用いられたプロンプトを体系的にまとめたコレクションです。各動画のオリジナルとライブ再現版を比較できます。",
+        "applications": "AIを活用した動画生成のプロンプトエンジニアリングを学習・研究したい方に最適です。"
       },
       {
         "rank": 5,
@@ -1047,7 +1044,7 @@
         "full_name": "JuneYaooo/rea-video",
         "html_url": "https://github.com/JuneYaooo/rea-video",
         "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-        "stargazers_count": 14046,
+        "stargazers_count": 16287,
         "language": "Python",
         "owner": {
           "login": "JuneYaooo",
@@ -1057,37 +1054,17 @@
           "name": "Apache License 2.0",
           "spdx_id": "Apache-2.0"
         },
-        "translatedName": "rea-video (動画逆エンジニアリングツール)",
-        "features": "実写、AI生成、コード生成といったあらゆる動画をショット単位で分解し、その作成手法を解析するツールです。解析結果はオープンなVIDEO.md形式で出力されます。",
-        "applications": "他者の動画制作技術を学び、自分の作品で同じ手法を再現したい動画クリエイターに最適です。"
+        "translatedName": "rea-video",
+        "features": "撮影された映像からAI生成、コード生成まで、あらゆる動画の構成をショット単位で逆エンジニアリングするツールです。分析結果をVIDEO.md形式で出力し、詳細な制作プロセスを共有します。",
+        "applications": "高品質な動画の制作手法を解明し、独自のコンテンツ制作に応用したい映像制作者に役立ちます。"
       },
       {
         "rank": 6,
-        "name": "ffmpeg-skill",
-        "full_name": "kajisho5/ffmpeg-skill",
-        "html_url": "https://github.com/kajisho5/ffmpeg-skill",
-        "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-        "stargazers_count": 12024,
-        "language": "Python",
-        "owner": {
-          "login": "kajisho5",
-          "avatar_url": "https://avatars.githubusercontent.com/u/20648875?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "ffmpeg-skill (AIエージェント用FFmpegツールキット)",
-        "features": "Claude CodeやCursor等のAIエージェント向けに最適化された42種類のFFmpegツール群です。クラウド接続やAPIキーを必要とせず、ローカル環境で動画編集やフォーマット変換を実行可能です。",
-        "applications": "AIコードエージェントを使って、ローカル環境で自動化された動画編集ワークフローを構築したい開発者に最適です。"
-      },
-      {
-        "rank": 7,
         "name": "replica-skill",
         "full_name": "Jakeschincariol/replica-skill",
         "html_url": "https://github.com/Jakeschincariol/replica-skill",
         "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-        "stargazers_count": 10848,
+        "stargazers_count": 11569,
         "language": "Python",
         "owner": {
           "login": "Jakeschincariol",
@@ -1097,37 +1074,17 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "replica-skill (アプリクローン・解析ツール)",
-        "features": "アプリケーションの逆エンジニアリングから再構築、バグテスト、機能改善までをサポートする11種類のスキルセットです。MITライセンスで提供され、無料で利用可能です。",
-        "applications": "既存アプリの仕組みを解析してクローンを作成したい開発者や、アプリの品質向上を目指すQAエンジニアに便利です。"
+        "translatedName": "replica-skill",
+        "features": "アプリケーションを複製・再構築し、バグの特定からユーザー不満点の修正までを自動化する11種類のClaude用スキルセットです。MITライセンスで提供されています。",
+        "applications": "既存アプリのソースコード解析や機能強化を効率的に行いたいソフトウェアエンジニア向けです。"
       },
       {
-        "rank": 8,
-        "name": "universal-modder",
-        "full_name": "rehan-remade/universal-modder",
-        "html_url": "https://github.com/rehan-remade/universal-modder",
-        "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-        "stargazers_count": 9923,
-        "language": "Python",
-        "owner": {
-          "login": "rehan-remade",
-          "avatar_url": "https://avatars.githubusercontent.com/u/173837546?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "universal-modder (AI PCゲームMOD開発ツール)",
-        "features": "Claude Codeと連携し、PCゲームの逆エンジニアリング、リソース生成、インゲームテストを自動化するスキルセットです。fal MCPを活用して、アートや3Dモデル、音声を生成しMOD作成を支援します。",
-        "applications": "AIの力を借りてPCゲームのMOD制作を効率化・自動化したいゲーマーや開発者に適しています。"
-      },
-      {
-        "rank": 9,
+        "rank": 7,
         "name": "openfilm",
         "full_name": "openfilm/openfilm",
         "html_url": "https://github.com/openfilm/openfilm",
         "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-        "stargazers_count": 9646,
+        "stargazers_count": 10341,
         "language": "TypeScript",
         "owner": {
           "login": "openfilm",
@@ -1137,17 +1094,37 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "openfilm (AI動画制作エージェント)",
-        "features": "コーディングエージェントを動画編集エージェントへと拡張するオープンソースのプラットフォームです。AIが生成した動画内容を、後からエディターを用いて自由に変更可能です。",
-        "applications": "動画制作プロセスを自動化しつつ、最終的な編集の柔軟性も確保したいクリエイターに最適です。"
+        "translatedName": "openfilm",
+        "features": "あらゆるコーディングエージェントを動画生成エージェントへと変貌させるオープンソースプラットフォームです。生成されたコンテンツを後から編集するためのツールも統合されています。",
+        "applications": "AIエージェントを用いた自動動画制作フローを構築・制御したい開発者におすすめです。"
       },
       {
-        "rank": 10,
+        "rank": 8,
+        "name": "universal-modder",
+        "full_name": "rehan-remade/universal-modder",
+        "html_url": "https://github.com/rehan-remade/universal-modder",
+        "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+        "stargazers_count": 10050,
+        "language": "Python",
+        "owner": {
+          "login": "rehan-remade",
+          "avatar_url": "https://avatars.githubusercontent.com/u/173837546?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "universal-modder",
+        "features": "PCゲームに対して、Claude Codeを活用した逆エンジニアリングやゲームモッドの作成を支援するツール群です。アート、3Dモデル、音源の生成からゲーム内テストまでをサポートします。",
+        "applications": "PCゲームのカスタマイズやモッド開発を効率化したいゲーマーや開発者に最適です。"
+      },
+      {
+        "rank": 9,
         "name": "huashu-art-motion",
         "full_name": "alchaincyf/huashu-art-motion",
         "html_url": "https://github.com/alchaincyf/huashu-art-motion",
         "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-        "stargazers_count": 7826,
+        "stargazers_count": 8253,
         "language": "JavaScript",
         "owner": {
           "login": "alchaincyf",
@@ -1157,17 +1134,17 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "huashu-art-motion (コードによる芸術アニメーションツール)",
-        "features": "35種類の芸術的スタイルと9種類の解説用文法を備え、コードを実行するだけで静止画に動きを与えるツールです。プログラミングの力で美術作品を動的に表現します。",
-        "applications": "デジタルアートの表現手法を広げたいアーティストや、動的なビジュアルを制作したいプログラマーに適しています。"
+        "translatedName": "huashu-art-motion",
+        "features": "35種類の芸術的スタイルと9種類の構文規則を組み合わせ、コードを用いて静止画をアニメーション化するスキルセットです。視覚的な表現力を重視したコード設計が特徴です。",
+        "applications": "プログラミングを通じて独特な芸術的アニメーションを作成したいアーティストやエンジニア向けです。"
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "printfilm",
         "full_name": "yi1108/printfilm",
         "html_url": "https://github.com/yi1108/printfilm",
         "description": "PRINTFILM: AI short-video marketing and AI short-drama creation platform",
-        "stargazers_count": 7141,
+        "stargazers_count": 7092,
         "language": "Python",
         "owner": {
           "login": "yi1108",
@@ -1177,9 +1154,29 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "printfilm (AIショート動画・ドラマ制作プラットフォーム)",
-        "features": "AIを活用したマーケティング向けショート動画およびショートドラマの制作に特化したプラットフォームです。効率的なコンテンツ制作を支援する機能を統合しています。",
-        "applications": "ソーシャルメディア向けの短尺動画コンテンツを、AIを活用して効率的に大量生産したいクリエイターやマーケターにおすすめです。"
+        "translatedName": "printfilm",
+        "features": "AIを活用したショート動画マーケティングと、短編ドラマの制作に特化したプラットフォームです。効率的なコンテンツ生成から公開までのプロセスをサポートします。",
+        "applications": "短期間で効率的にマーケティング用のショート動画やドラマを制作したい企業やコンテンツ制作者に役立ちます。"
+      },
+      {
+        "rank": 11,
+        "name": "Veyra-NRVideo",
+        "full_name": "Likely7/Veyra-NRVideo",
+        "html_url": "https://github.com/Likely7/Veyra-NRVideo",
+        "description": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
+        "stargazers_count": 6845,
+        "language": "C++",
+        "owner": {
+          "login": "Likely7",
+          "avatar_url": "https://avatars.githubusercontent.com/u/243683505?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "Veyra-NRVideo",
+        "features": "AI超解像やDLSS 5フレーム生成を組み合わせ、動画やキャプチャ映像の画質を劇的に向上させる高度なWindows向けプレイヤーです。リアルタイムで次世代の視覚体験を提供します。",
+        "applications": "ゲーム実況やキャプチャ映像の画質を、最新AI技術で最高品質に引き上げたいユーザー向けです。"
       },
       {
         "rank": 12,
@@ -1187,7 +1184,7 @@
         "full_name": "ARahim3/DigUp",
         "html_url": "https://github.com/ARahim3/DigUp",
         "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
-        "stargazers_count": 6569,
+        "stargazers_count": 6628,
         "language": "Swift",
         "owner": {
           "login": "ARahim3",
@@ -1197,9 +1194,9 @@
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "DigUp (ローカル検索・推論エンジン)",
-        "features": "GoogleのEmbeddingGemma 2を搭載した、ローカル環境で動作するファイル検索ツールです。写真、PDF、文書、動画内の内容を理解し、高度なセマンティック検索を可能にします。",
-        "applications": "PC内に散らばった大量のファイルを、内容に基づいて素早く正確に見つけ出したいユーザーに最適です。"
+        "translatedName": "DigUp",
+        "features": "GoogleのEmbeddingGemma 2を活用し、PC上のあらゆるファイル内容を自然言語で検索できるデバイス内検索ツールです。写真やPDF、コードなどをセマンティックに検索可能です。",
+        "applications": "PC内に散らばった膨大なドキュメントやメディアファイルの中から、必要な情報を瞬時に見つけ出したい方に最適です。"
       }
     ]
   }
