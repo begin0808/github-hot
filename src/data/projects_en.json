@@ -1,240 +1,246 @@
 {
-  "lastUpdated": "2026-12-26T04:46:08.078Z",
+  "lastUpdated": "2027-01-02T04:59:33.171Z",
   "periods": {
     "week": [
       {
         "rank": 1,
-        "name": "mitnc",
-        "full_name": "the-shop/mitnc",
-        "html_url": "https://github.com/the-shop/mitnc",
-        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "stargazers_count": 24792,
-        "language": null,
+        "name": "tinydroid",
+        "full_name": "zhinea/tinydroid",
+        "html_url": "https://github.com/zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "stargazers_count": 5575,
+        "language": "Rust",
         "owner": {
-          "login": "the-shop",
-          "avatar_url": "https://avatars.githubusercontent.com/u/15170113?v=4"
+          "login": "zhinea",
+          "avatar_url": "https://avatars.githubusercontent.com/u/79736504?v=4"
         },
         "license": {
           "name": "Other",
           "spdx_id": "NOASSERTION"
         },
-        "translatedName": "mitnc",
-        "features": "This project provides a unique software license that follows MIT-style permissive terms but explicitly excludes Anthropic, PBC from its usage rights. It is designed for developers who wish to share their code openly while restricting specific AI companies.",
-        "applications": "Useful for developers who support open source but want to place ethical or legal constraints on the use of their work by specific commercial AI entities."
+        "translatedName": "tinydroid",
+        "features": "A highly efficient Android emulator that operates within 50 MB of RAM. It executes Android 11 applications as a single process without requiring a heavy virtual machine.",
+        "applications": "Ideal for developers and power users who need to run Android apps on Windows, Linux, or browsers with minimal system overhead."
       },
       {
         "rank": 2,
-        "name": "alma",
-        "full_name": "yetone/alma",
-        "html_url": "https://github.com/yetone/alma",
-        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "stargazers_count": 5223,
-        "language": "Go",
+        "name": "wet-pixels",
+        "full_name": "DeadInternetStudios/wet-pixels",
+        "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "stargazers_count": 5431,
+        "language": "Python",
         "owner": {
-          "login": "yetone",
-          "avatar_url": "https://avatars.githubusercontent.com/u/1206493?v=4"
+          "login": "DeadInternetStudios",
+          "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4"
         },
         "license": {
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "alma",
-        "features": "Alma is a cross-platform AI agent harness and GUI client for herdr. It supports Windows, macOS, Linux, and mobile platforms to manage AI agent workflows.",
-        "applications": "Ideal for users looking for a unified interface to control and manage AI agents across desktop and mobile devices."
+        "translatedName": "wet-pixels",
+        "features": "A Python-based toolkit that provides dynamic lighting and weather effects for pixel art. It includes an AI agent skill that integrates seamlessly with game engines like Godot.",
+        "applications": "Useful for indie game developers looking to add sophisticated, real-time lighting to pixel art styles."
       },
       {
         "rank": 3,
-        "name": "open-ui",
-        "full_name": "21ar/open-ui",
-        "html_url": "https://github.com/21ar/open-ui",
-        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-        "stargazers_count": 4719,
-        "language": "Python",
+        "name": "PocketNT",
+        "full_name": "everettjf/PocketNT",
+        "html_url": "https://github.com/everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "stargazers_count": 5400,
+        "language": "C++",
         "owner": {
-          "login": "21ar",
-          "avatar_url": "https://avatars.githubusercontent.com/u/77522916?v=4"
+          "login": "everettjf",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1665109?v=4"
         },
-        "license": null,
-        "translatedName": "open-ui",
-        "features": "A comprehensive collection of real-world UI interactions, motion patterns, and design best practices. It serves as a visual and technical library for modern interface design.",
-        "applications": "Perfect for designers and frontend developers seeking inspiration and guidance on implementing sophisticated UI animations and interaction flows."
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "PocketNT",
+        "features": "A user-mode NT kernel implementation that runs Windows programs natively on ARM64 Android devices. It supports x64 and x86 applications by utilizing Windows' own translation layer without a virtual machine.",
+        "applications": "Enables users to run legacy or productivity Windows software on their mobile devices for portable computing."
       },
       {
         "rank": 4,
-        "name": "smooth",
-        "full_name": "fursonek/smooth",
-        "html_url": "https://github.com/fursonek/smooth",
-        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-        "stargazers_count": 3284,
-        "language": "Rust",
+        "name": "Droidmony",
+        "full_name": "NarYuki/Droidmony",
+        "html_url": "https://github.com/NarYuki/Droidmony",
+        "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+        "stargazers_count": 3682,
+        "language": "Kotlin",
         "owner": {
-          "login": "fursonek",
-          "avatar_url": "https://avatars.githubusercontent.com/u/47711797?v=4"
+          "login": "NarYuki",
+          "avatar_url": "https://avatars.githubusercontent.com/u/119187792?v=4"
         },
         "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
         },
-        "translatedName": "smooth",
-        "features": "A lightweight system utility for Windows 11 written in Rust that provides a bar, home panel, start menu, and window switcher. It aims to improve user productivity and desktop navigation.",
-        "applications": "Suitable for Windows 11 users who prefer a custom, performant, and memory-efficient alternative to the native taskbar and shell environment."
+        "translatedName": "Droidmony",
+        "features": "A lightweight implementation that allows the HarmonyOS experience to run as a standard application on ARM64 Android devices. It achieves this without requiring root access or a virtual machine.",
+        "applications": "Suitable for enthusiasts who want to test or experience the HarmonyOS environment directly on their existing Android hardware."
       },
       {
         "rank": 5,
-        "name": "skyfall",
-        "full_name": "PycKamil/skyfall",
-        "html_url": "https://github.com/PycKamil/skyfall",
-        "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-        "stargazers_count": 2949,
-        "language": "Swift",
+        "name": "gln",
+        "full_name": "constantterm/gln",
+        "html_url": "https://github.com/constantterm/gln",
+        "description": null,
+        "stargazers_count": 3157,
+        "language": "Lean",
         "owner": {
-          "login": "PycKamil",
-          "avatar_url": "https://avatars.githubusercontent.com/u/1215063?v=4"
+          "login": "constantterm",
+          "avatar_url": "https://avatars.githubusercontent.com/u/375011991?v=4"
         },
         "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
         },
-        "translatedName": "skyfall",
-        "features": "A local-first macOS agent powered by Gemma and Apple Core AI that understands screen content. It autonomously proposes and performs actions without needing cloud-based data processing.",
-        "applications": "Highly recommended for privacy-conscious users who want to automate repetitive tasks on their macOS machine without exposing screen data to third-party services."
+        "translatedName": "gln",
+        "features": "A project focused on the Lean programming language and theorem proving environment. It utilizes mathematical logic to verify complex computational problems.",
+        "applications": "Designed for researchers and mathematicians working on formal verification and rigorous mathematical proofs."
       },
       {
         "rank": 6,
-        "name": "uncensored-ai-photo-video-generators",
-        "full_name": "cvhris144/uncensored-ai-photo-video-generators",
-        "html_url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-        "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-        "stargazers_count": 2619,
-        "language": null,
+        "name": "NatuPy",
+        "full_name": "mino-minomushi/NatuPy",
+        "html_url": "https://github.com/mino-minomushi/NatuPy",
+        "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+        "stargazers_count": 2639,
+        "language": "Python",
         "owner": {
-          "login": "cvhris144",
-          "avatar_url": "https://avatars.githubusercontent.com/u/222454790?v=4"
+          "login": "mino-minomushi",
+          "avatar_url": "https://avatars.githubusercontent.com/u/277387282?v=4"
         },
-        "license": null,
-        "translatedName": "uncensored-ai-photo-video-generators",
-        "features": "A platform offering completely uncensored AI generation tools for photo and video creation. It supports natural language input for both text and voice prompts.",
-        "applications": "Targeted at adult users seeking unrestricted creative freedom for AI-generated visual and audio content."
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "NatuPy",
+        "features": "A Python library dedicated to simulating natural breast motion physics. It applies scientific modeling to create realistic physical interactions in animated characters.",
+        "applications": "Used by 3D character animators and game developers to enhance the realism of character movement."
       },
       {
         "rank": 7,
-        "name": "3uFPSync",
-        "full_name": "khanhduytran0/3uFPSync",
-        "html_url": "https://github.com/khanhduytran0/3uFPSync",
-        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-        "stargazers_count": 2184,
-        "language": "Python",
+        "name": "Trapman",
+        "full_name": "colombo-77/Trapman",
+        "html_url": "https://github.com/colombo-77/Trapman",
+        "description": "Endless honeypot maze for AI attack agents",
+        "stargazers_count": 2596,
+        "language": "JavaScript",
         "owner": {
-          "login": "khanhduytran0",
-          "avatar_url": "https://avatars.githubusercontent.com/u/40482367?v=4"
+          "login": "colombo-77",
+          "avatar_url": "https://avatars.githubusercontent.com/u/62880703?v=4"
         },
         "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
         },
-        "translatedName": "3uFPSync",
-        "features": "A standalone Python script that manages the installation of 3uTools' FairPlay credentials to iOS devices. It enables the permanent signing and installation of delisted applications.",
-        "applications": "Designed for power users and iOS enthusiasts who want to regain access to or maintain legacy applications no longer available on the App Store."
+        "translatedName": "Trapman",
+        "features": "An interactive honeypot maze built with JavaScript specifically designed to ensnare and analyze AI attack agents. It creates an endless environment to study malicious AI behavior.",
+        "applications": "Cybersecurity researchers can use it to track, observe, and mitigate automated threats from adversarial AI bots."
       },
       {
         "rank": 8,
-        "name": "pretrain-index",
-        "full_name": "Sudhendra/pretrain-index",
-        "html_url": "https://github.com/Sudhendra/pretrain-index",
-        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "stargazers_count": 1809,
-        "language": "TypeScript",
+        "name": "bleed",
+        "full_name": "anomalyco/bleed",
+        "html_url": "https://github.com/anomalyco/bleed",
+        "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+        "stargazers_count": 2194,
+        "language": null,
         "owner": {
-          "login": "Sudhendra",
-          "avatar_url": "https://avatars.githubusercontent.com/u/14111214?v=4"
+          "login": "anomalyco",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
         },
         "license": {
-          "name": "Other",
-          "spdx_id": "NOASSERTION"
+          "name": "MIT License",
+          "spdx_id": "MIT"
         },
-        "translatedName": "pretrain-index",
-        "features": "A markdown-based knowledge base and lite-graph tool containing over 350 specs and 1,400 edges. It provides REST/Scalar APIs and MCP integration to manage frontier AI lab data.",
-        "applications": "Essential for AI researchers and engineers who need to track, organize, and access metadata about frontier AI laboratory models and sources."
+        "translatedName": "bleed",
+        "features": "A browser-based design tool that integrates layout, photo editing, and live shaders into a single canvas. It supports both human designers and automated AI agents.",
+        "applications": "Perfect for creative professionals and AI developers who need a versatile, account-free workspace for visual content generation."
       },
       {
         "rank": 9,
-        "name": "opentick",
-        "full_name": "RitOnchain/opentick",
-        "html_url": "https://github.com/RitOnchain/opentick",
-        "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-        "stargazers_count": 1651,
-        "language": "HTML",
+        "name": "gflow4ai",
+        "full_name": "andrew-babo/gflow4ai",
+        "html_url": "https://github.com/andrew-babo/gflow4ai",
+        "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+        "stargazers_count": 2179,
+        "language": "TypeScript",
         "owner": {
-          "login": "RitOnchain",
-          "avatar_url": "https://avatars.githubusercontent.com/u/184302462?v=4"
+          "login": "andrew-babo",
+          "avatar_url": "https://avatars.githubusercontent.com/u/204065716?v=4"
         },
         "license": {
           "name": "MIT License",
           "spdx_id": "MIT"
         },
-        "translatedName": "opentick",
-        "features": "A minimalist, high-performance trading view alternative distributed as a single binary. It requires no API keys or signups, operating with negligible memory and zero dependencies.",
-        "applications": "Useful for traders who want a fast, local, and private application to monitor market data without the overhead of web-based platforms."
+        "translatedName": "gflow4ai",
+        "features": "An open-source Windows studio that connects AI models like Claude and ChatGPT to Google Flow accounts. It allows agents to automate the creation of images and videos.",
+        "applications": "Helps content creators automate complex multimedia workflows by leveraging AI agents to manage their media assets."
       },
       {
         "rank": 10,
-        "name": "codex-jailbreak",
-        "full_name": "vunokfertoas/codex-jailbreak",
-        "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-        "stargazers_count": 1581,
-        "language": "Python",
+        "name": "WinDroid",
+        "full_name": "WindySha/WinDroid",
+        "html_url": "https://github.com/WindySha/WinDroid",
+        "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+        "stargazers_count": 1499,
+        "language": "C++",
         "owner": {
-          "login": "vunokfertoas",
-          "avatar_url": "https://avatars.githubusercontent.com/u/272185837?v=4"
-        },
-        "license": {
-          "name": "Other",
-          "spdx_id": "NOASSERTION"
-        },
-        "translatedName": "codex-jailbreak",
-        "features": "A curated repository of prompts, skills, and techniques designed to bypass the safety restrictions of various AI models like Codex and GPT. It provides guides for integrating these bypasses with platforms like DeepSeek.",
-        "applications": "Intended for security researchers and developers exploring AI model safety, guardrail robustness, and prompt injection testing."
-      },
-      {
-        "rank": 11,
-        "name": "paywall-expert",
-        "full_name": "adaptyteam/paywall-expert",
-        "html_url": "https://github.com/adaptyteam/paywall-expert",
-        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-        "stargazers_count": 1204,
-        "language": "Python",
-        "owner": {
-          "login": "adaptyteam",
-          "avatar_url": "https://avatars.githubusercontent.com/u/54936237?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "paywall-expert",
-        "features": "A specialized skill for Claude Code that assists developers in managing paywalls and pricing strategies. It provides data-driven support for launching, pausing, or reverting pricing changes.",
-        "applications": "Ideal for software businesses and product managers looking to automate and optimize their monetization strategies via AI-assisted decision-making."
-      },
-      {
-        "rank": 12,
-        "name": "ChipCell",
-        "full_name": "whstudio123/ChipCell",
-        "html_url": "https://github.com/whstudio123/ChipCell",
-        "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-        "stargazers_count": 1203,
-        "language": "C",
-        "owner": {
-          "login": "whstudio123",
-          "avatar_url": "https://avatars.githubusercontent.com/u/62082964?v=4"
+          "login": "WindySha",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5637479?v=4"
         },
         "license": {
           "name": "GNU General Public License v3.0",
           "spdx_id": "GPL-3.0"
         },
-        "translatedName": "ChipCell",
-        "features": "A single-chip LTE base station project implemented on an ESP32-S3 microcontroller. It demonstrates the ability to authenticate test SIMs and serve web content over 4G networks.",
-        "applications": "A fascinating project for network engineers and IoT enthusiasts interested in cellular communication protocols and embedded radio hardware."
+        "translatedName": "WinDroid",
+        "features": "Allows Windows 10 Mobile (ARM64) to run natively on Android devices as a simple app. It provides a direct execution environment without the need for root permissions or virtualization.",
+        "applications": "Provides a way for mobile OS collectors and developers to run legacy Windows Mobile environments on modern Android smartphones."
+      },
+      {
+        "rank": 11,
+        "name": "switchblade",
+        "full_name": "anomalyco/switchblade",
+        "html_url": "https://github.com/anomalyco/switchblade",
+        "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+        "stargazers_count": 1453,
+        "language": "C",
+        "owner": {
+          "login": "anomalyco",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "switchblade",
+        "features": "A high-performance, native keyboard launcher designed to work across macOS, Windows, and Linux. It is built for speed using the C programming language.",
+        "applications": "A productivity tool for power users who want to accelerate their workflow via keyboard-driven system commands."
+      },
+      {
+        "rank": 12,
+        "name": "anime-pilot",
+        "full_name": "andrewtdiz/anime-pilot",
+        "html_url": "https://github.com/andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "stargazers_count": 1432,
+        "language": "TypeScript",
+        "owner": {
+          "login": "andrewtdiz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/59515127?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "anime-pilot",
+        "features": "A project focused on representing an anime-style character entirely through code. It leverages the Clay Engine for rendering and logic.",
+        "applications": "Useful for developers exploring generative character design and procedural animation in digital environments."
       }
     ],
     "month": [
@@ -244,7 +250,7 @@
         "full_name": "walidboulanouar/freefall",
         "html_url": "https://github.com/walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "stargazers_count": 43776,
+        "stargazers_count": 48831,
         "language": "Python",
         "owner": {
           "login": "walidboulanouar",
@@ -255,116 +261,16 @@
           "spdx_id": "MIT"
         },
         "translatedName": "freefall",
-        "features": "An open-source macOS voice and screen agent designed as an alternative to OpenAI Skydive. It integrates seamlessly with various AI models to provide interactive, voice-controlled automation.",
-        "applications": "Ideal for users looking to build custom voice-activated desktop assistants or automate repetitive macOS tasks using their preferred AI models."
+        "features": "A macOS-based voice and screen agent that integrates with various AI models. It features interactive capabilities allowing users to control their system via voice commands.",
+        "applications": "Ideal for macOS power users who want an open-source automation tool to perform tasks using AI-driven voice interaction."
       },
       {
         "rank": 2,
-        "name": "sculta",
-        "full_name": "wrong-nebula/sculta",
-        "html_url": "https://github.com/wrong-nebula/sculta",
-        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-        "stargazers_count": 38646,
-        "language": "Rust",
-        "owner": {
-          "login": "wrong-nebula",
-          "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "sculta",
-        "features": "A lightweight 1.2 MB 3D modeling engine written in pure Rust that functions as a headless alternative to Blender. It supports B-rep modeling and includes both a command-line interface and an MCP server.",
-        "applications": "Perfect for AI agents that need to perform complex 3D geometry generation or processing tasks without the overhead of a full GUI application."
-      },
-      {
-        "rank": 3,
-        "name": "rattle",
-        "full_name": "anthropics/rattle",
-        "html_url": "https://github.com/anthropics/rattle",
-        "description": null,
-        "stargazers_count": 33304,
-        "language": "Rust",
-        "owner": {
-          "login": "anthropics",
-          "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "rattle",
-        "features": "A project developed in Rust by the Anthropic team. While specific technical details are currently limited, it represents a high-performance system-level tool.",
-        "applications": "Likely intended for infrastructure or low-level operational tasks within AI-driven workflows."
-      },
-      {
-        "rank": 4,
-        "name": "mitnc",
-        "full_name": "the-shop/mitnc",
-        "html_url": "https://github.com/the-shop/mitnc",
-        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "stargazers_count": 24792,
-        "language": null,
-        "owner": {
-          "login": "the-shop",
-          "avatar_url": "https://avatars.githubusercontent.com/u/15170113?v=4"
-        },
-        "license": {
-          "name": "Other",
-          "spdx_id": "NOASSERTION"
-        },
-        "translatedName": "mitnc",
-        "features": "A software licensing model that provides permissive MIT-style terms to all users with an explicit exclusion for Anthropic, PBC. It functions as a legal mechanism to control distribution rights.",
-        "applications": "Useful for developers who wish to share their code openly while preventing specific commercial entities from utilizing their work."
-      },
-      {
-        "rank": 5,
-        "name": "iDroid",
-        "full_name": "tiann/iDroid",
-        "html_url": "https://github.com/tiann/iDroid",
-        "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-        "stargazers_count": 21173,
-        "language": "C++",
-        "owner": {
-          "login": "tiann",
-          "avatar_url": "https://avatars.githubusercontent.com/u/4233744?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "iDroid",
-        "features": "A sophisticated tool that allows for running unmodified iOS, iPadOS, and other Apple operating systems natively on Android devices. It achieves this without root access or traditional hardware emulation.",
-        "applications": "Enables power users and researchers to run Apple-specific software directly on mobile hardware, breaking down ecosystem barriers."
-      },
-      {
-        "rank": 6,
-        "name": "tailremote",
-        "full_name": "LewisOrton/tailremote",
-        "html_url": "https://github.com/LewisOrton/tailremote",
-        "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-        "stargazers_count": 16834,
-        "language": "C",
-        "owner": {
-          "login": "LewisOrton",
-          "avatar_url": "https://avatars.githubusercontent.com/u/9100561?v=4"
-        },
-        "license": {
-          "name": "GNU Affero General Public License v3.0",
-          "spdx_id": "AGPL-3.0"
-        },
-        "translatedName": "tailremote",
-        "features": "A high-performance remote desktop solution featuring a tiny 0.5 MB host binary and ultra-low latency. It is optimized for use over Tailscale and local area networks for a seamless experience.",
-        "applications": "Best for remote workers or IT administrators requiring a lightweight and lag-free connection to their workstations."
-      },
-      {
-        "rank": 7,
         "name": "blood",
         "full_name": "anomalyco/blood",
         "html_url": "https://github.com/anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
-        "stargazers_count": 11998,
+        "stargazers_count": 36237,
         "language": "C",
         "owner": {
           "login": "anomalyco",
@@ -375,36 +281,96 @@
           "spdx_id": "MIT"
         },
         "translatedName": "blood",
-        "features": "A high-performance, minimalist programming language designed for extreme speed and general-purpose development. It prioritizes raw execution efficiency for diverse computing tasks.",
-        "applications": "Suitable for systems engineers and performance-critical software developers who need to build high-speed applications from the ground up."
+        "features": "A high-performance programming language designed for extreme speed and versatility. It emphasizes efficient execution for building complex software systems.",
+        "applications": "Useful for developers working on performance-critical infrastructure, game engines, or system-level applications."
       },
       {
-        "rank": 8,
-        "name": "f-ck_data_brokers",
-        "full_name": "gary23w/f-ck_data_brokers",
-        "html_url": "https://github.com/gary23w/f-ck_data_brokers",
-        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-        "stargazers_count": 11885,
-        "language": "Python",
+        "rank": 3,
+        "name": "rattle",
+        "full_name": "anthropics/rattle",
+        "html_url": "https://github.com/anthropics/rattle",
+        "description": null,
+        "stargazers_count": 34875,
+        "language": "Rust",
         "owner": {
-          "login": "gary23w",
-          "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4"
+          "login": "anthropics",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4"
         },
         "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
         },
-        "translatedName": "f-ck_data_brokers",
-        "features": "A Python-based automation script that identifies data brokers and submits opt-out or deletion requests on behalf of the user. It streamlines the process of managing personal data privacy.",
-        "applications": "Helps individuals protect their digital footprint by automatically removing their personal information from various data-collection platforms."
+        "translatedName": "rattle",
+        "features": "A system developed by Anthropic using the Rust programming language. While details are limited, it focuses on high-reliability software components.",
+        "applications": "Likely intended for researchers or developers involved in AI safety or high-performance systems development."
       },
       {
-        "rank": 9,
+        "rank": 4,
+        "name": "mitnc",
+        "full_name": "the-shop/mitnc",
+        "html_url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "stargazers_count": 26815,
+        "language": null,
+        "owner": {
+          "login": "the-shop",
+          "avatar_url": "https://avatars.githubusercontent.com/u/15170113?v=4"
+        },
+        "license": {
+          "name": "Other",
+          "spdx_id": "NOASSERTION"
+        },
+        "translatedName": "mitnc",
+        "features": "A permissive open-source license that mirrors the MIT license while adding specific clauses to prevent asymmetric AI research restrictions or gated access by controlled groups.",
+        "applications": "Provides a legal framework for creators who want to keep their AI projects open and accessible while preventing restrictive usage by certain organizations."
+      },
+      {
+        "rank": 5,
+        "name": "iDroid",
+        "full_name": "tiann/iDroid",
+        "html_url": "https://github.com/tiann/iDroid",
+        "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+        "stargazers_count": 25697,
+        "language": "C++",
+        "owner": {
+          "login": "tiann",
+          "avatar_url": "https://avatars.githubusercontent.com/u/4233744?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "iDroid",
+        "features": "An innovative framework that allows unmodified iOS, iPadOS, and macOS to run natively on Android hardware. It operates without requiring root access or traditional emulation layers.",
+        "applications": "Designed for tech enthusiasts and researchers interested in cross-platform OS interoperability on mobile hardware."
+      },
+      {
+        "rank": 6,
+        "name": "smooth",
+        "full_name": "fursonek/smooth",
+        "html_url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stargazers_count": 15681,
+        "language": "Rust",
+        "owner": {
+          "login": "fursonek",
+          "avatar_url": "https://avatars.githubusercontent.com/u/47711797?v=4"
+        },
+        "license": {
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0"
+        },
+        "translatedName": "smooth",
+        "features": "A lightweight taskbar, home panel, and window switcher for Windows 11 developed in Rust. It focuses on providing a modern and responsive user interface experience.",
+        "applications": "Perfect for Windows 11 users who want to customize their desktop workflow with a faster, more minimalist alternative to the standard shell."
+      },
+      {
+        "rank": 7,
         "name": "NoModem",
         "full_name": "jonathanmuller/NoModem",
         "html_url": "https://github.com/jonathanmuller/NoModem",
         "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-        "stargazers_count": 11716,
+        "stargazers_count": 12595,
         "language": "C",
         "owner": {
           "login": "jonathanmuller",
@@ -415,779 +381,16 @@
           "spdx_id": "AGPL-3.0"
         },
         "translatedName": "NoModem",
-        "features": "A software-defined radio implementation that turns an ESP32-S3 microcontroller into an LTE device without a physical modem or SIM. It supports network communication over standard IP, UDP, and TCP protocols.",
-        "applications": "Ideal for IoT developers and security researchers working on low-cost cellular communication projects using affordable hardware."
-      },
-      {
-        "rank": 10,
-        "name": "nvdriver",
-        "full_name": "nvdriver/nvdriver",
-        "html_url": "https://github.com/nvdriver/nvdriver",
-        "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-        "stargazers_count": 10404,
-        "language": "Rust",
-        "owner": {
-          "login": "nvdriver",
-          "avatar_url": "https://avatars.githubusercontent.com/u/364642596?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "nvdriver",
-        "features": "A clean-room implementation of a Linux kernel driver for NVIDIA GPUs written entirely in Rust. It provides compatibility with CUDA, NVML, Vulkan, and DRM/KMS standards.",
-        "applications": "Designed for developers and researchers who require an open-source, memory-safe alternative to proprietary NVIDIA kernel modules."
-      },
-      {
-        "rank": 11,
-        "name": "Game-Anything",
-        "full_name": "HKUDS/Game-Anything",
-        "html_url": "https://github.com/HKUDS/Game-Anything",
-        "description": "Game-Anything: Play Games. Learn Anything",
-        "stargazers_count": 9455,
-        "language": "JavaScript",
-        "owner": {
-          "login": "HKUDS",
-          "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "Game-Anything",
-        "features": "An interactive web-based project that utilizes game mechanics to facilitate learning. It transforms traditional educational content into engaging, playable experiences.",
-        "applications": "Useful for educators and students who want to improve knowledge retention through gamified learning methods."
-      },
-      {
-        "rank": 12,
-        "name": "all-uncensored-ai",
-        "full_name": "51bodila/all-uncensored-ai",
-        "html_url": "https://github.com/51bodila/all-uncensored-ai",
-        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-        "stargazers_count": 8707,
-        "language": "Python",
-        "owner": {
-          "login": "51bodila",
-          "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "all-uncensored-ai",
-        "features": "A comprehensive Python utility that automates the discovery, installation, and optimization of uncensored AI models via Ollama. It ensures a private, offline environment for AI experimentation.",
-        "applications": "Perfect for privacy-conscious users who want to run unrestricted, local language models on their own consumer hardware without external data dependencies."
-      }
-    ],
-    "three_months": [
-      {
-        "rank": 1,
-        "name": "photocraft",
-        "full_name": "storytold/photocraft",
-        "html_url": "https://github.com/storytold/photocraft",
-        "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-        "stargazers_count": 85996,
-        "language": "Rust",
-        "owner": {
-          "login": "storytold",
-          "avatar_url": "https://avatars.githubusercontent.com/u/76897702?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "PhotoCraft",
-        "features": "A photo editing application developed entirely in pure Rust. It focuses on performance, memory safety, and native execution.",
-        "applications": "Ideal for users seeking a lightweight, high-performance photo editor without reliance on heavy frameworks."
-      },
-      {
-        "rank": 2,
-        "name": "dsh-Go",
-        "full_name": "ccch1mneyyy/dsh-Go",
-        "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-        "stargazers_count": 78097,
-        "language": "Dart",
-        "owner": {
-          "login": "ccch1mneyyy",
-          "avatar_url": "https://avatars.githubusercontent.com/u/268149062?v=4"
-        },
-        "license": {
-          "name": "GNU Affero General Public License v3.0",
-          "spdx_id": "AGPL-3.0"
-        },
-        "translatedName": "dsh-Go",
-        "features": "A mobile-based agent harness that integrates with models like DeepSeek, Claude, and Codex. It supports running agents directly on a smartphone or remotely controlling a desktop machine.",
-        "applications": "Perfect for power users who want to manage AI agents on the go or bridge their mobile device with their desktop workflow."
-      },
-      {
-        "rank": 3,
-        "name": "cleanyourtv",
-        "full_name": "Gathin23/cleanyourtv",
-        "html_url": "https://github.com/Gathin23/cleanyourtv",
-        "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-        "stargazers_count": 66694,
-        "language": "Python",
-        "owner": {
-          "login": "Gathin23",
-          "avatar_url": "https://avatars.githubusercontent.com/u/94786511?v=4"
-        },
-        "license": {
-          "name": "Other",
-          "spdx_id": "NOASSERTION"
-        },
-        "translatedName": "CleanYourTV",
-        "features": "A tool designed to debloat Android and Google TV devices over a Wi-Fi connection. It allows users to strip away unwanted pre-installed software to create a clean, Apple TV-like interface.",
-        "applications": "Best for users looking to streamline their smart TV's UI and improve system performance by removing bloatware."
-      },
-      {
-        "rank": 4,
-        "name": "craft-anything",
-        "full_name": "storytold/craft-anything",
-        "html_url": "https://github.com/storytold/craft-anything",
-        "description": "Craft Anything: understand how any software works, and craft your own.",
-        "stargazers_count": 55948,
-        "language": "Rust",
-        "owner": {
-          "login": "storytold",
-          "avatar_url": "https://avatars.githubusercontent.com/u/76897702?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "Craft Anything",
-        "features": "A tool focused on reverse engineering and understanding the inner workings of existing software. It provides insights that enable developers to build their own custom software solutions.",
-        "applications": "Useful for software engineers and students who want to study software architecture and develop similar systems from scratch."
-      },
-      {
-        "rank": 5,
-        "name": "ARTEX",
-        "full_name": "BaaRai/ARTEX",
-        "html_url": "https://github.com/BaaRai/ARTEX",
-        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "stargazers_count": 52987,
-        "language": "Go",
-        "owner": {
-          "login": "BaaRai",
-          "avatar_url": "https://avatars.githubusercontent.com/u/130491490?v=4"
-        },
-        "license": {
-          "name": "GNU Affero General Public License v3.0",
-          "spdx_id": "AGPL-3.0"
-        },
-        "translatedName": "ARTEX",
-        "features": "An autonomous AI-driven penetration testing system that is model-agnostic and self-hosted. It provides evidence-backed security findings for robust analysis.",
-        "applications": "Designed for cybersecurity professionals and penetration testers who need an automated, autonomous tool for vulnerability assessment."
-      },
-      {
-        "rank": 6,
-        "name": "freefall",
-        "full_name": "walidboulanouar/freefall",
-        "html_url": "https://github.com/walidboulanouar/freefall",
-        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "stargazers_count": 43776,
-        "language": "Python",
-        "owner": {
-          "login": "walidboulanouar",
-          "avatar_url": "https://avatars.githubusercontent.com/u/72222865?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "Freefall",
-        "features": "A macOS-based voice and screen agent that serves as an open-source alternative to OpenAI's Skydive. It allows users to interact with their computer using voice commands and works with various LLMs.",
-        "applications": "Ideal for productivity enthusiasts who want to automate macOS tasks through voice interaction and vision-enabled AI."
-      },
-      {
-        "rank": 7,
-        "name": "Filee",
-        "full_name": "KnifeLemon/Filee",
-        "html_url": "https://github.com/KnifeLemon/Filee",
-        "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
-        "stargazers_count": 39508,
-        "language": "C#",
-        "owner": {
-          "login": "KnifeLemon",
-          "avatar_url": "https://avatars.githubusercontent.com/u/13937016?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "Filee",
-        "features": "An offline file converter supporting over 300 formats including images, documents, and multimedia. It operates via drag-and-drop and does not require Microsoft Office or internet uploads.",
-        "applications": "Great for users needing a secure, offline tool to manage bulk file conversions without privacy concerns or software dependencies."
+        "features": "Enables LTE cellular connectivity on an ESP32-S3 microcontroller using software-defined radio techniques. It implements SoftSIM functionality and network sockets without dedicated modem hardware.",
+        "applications": "Ideal for IoT developers building low-cost, compact devices that require direct cellular connectivity without expensive external hardware."
       },
       {
         "rank": 8,
-        "name": "sculta",
-        "full_name": "wrong-nebula/sculta",
-        "html_url": "https://github.com/wrong-nebula/sculta",
-        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-        "stargazers_count": 38646,
-        "language": "Rust",
-        "owner": {
-          "login": "wrong-nebula",
-          "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
-        },
-        "license": {
-          "name": "GNU General Public License v3.0",
-          "spdx_id": "GPL-3.0"
-        },
-        "translatedName": "Sculta",
-        "features": "A compact 1.2 MB 3D modeling engine written in Rust designed specifically for AI agents. It features B-rep modeling, CLI support, and an MCP server, serving as an alternative to headless Blender.",
-        "applications": "Targeted at AI developers who need a lightweight, headless 3D engine for programmatic 3D generation and modeling tasks."
-      },
-      {
-        "rank": 9,
-        "name": "Argus",
-        "full_name": "Ray-lea/Argus",
-        "html_url": "https://github.com/Ray-lea/Argus",
-        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "stargazers_count": 37576,
-        "language": "Rust",
-        "owner": {
-          "login": "Ray-lea",
-          "avatar_url": "https://avatars.githubusercontent.com/u/101520596?v=4"
-        },
-        "license": {
-          "name": "GNU Affero General Public License v3.0",
-          "spdx_id": "AGPL-3.0"
-        },
-        "translatedName": "Argus",
-        "features": "A modern task manager for Windows built using Rust and the GPUI framework. It offers a high-performance, visually polished interface for system monitoring.",
-        "applications": "Suitable for Windows users who want a faster, more modern alternative to the default Task Manager."
-      },
-      {
-        "rank": 10,
-        "name": "unslop",
-        "full_name": "heydamir/unslop",
-        "html_url": "https://github.com/heydamir/unslop",
-        "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-        "stargazers_count": 33868,
-        "language": "JavaScript",
-        "owner": {
-          "login": "heydamir",
-          "avatar_url": "https://avatars.githubusercontent.com/u/97800728?v=4"
-        },
-        "license": {
-          "name": "Creative Commons Attribution 4.0 International",
-          "spdx_id": "CC-BY-4.0"
-        },
-        "translatedName": "Unslop",
-        "features": "A Claude-powered tool that transforms raw or 'vibecoded' AI-generated UI prototypes into polished, functional, and well-designed interfaces.",
-        "applications": "Designed for developers and designers who use AI to generate layouts and need to refine them into production-ready designs quickly."
-      },
-      {
-        "rank": 11,
-        "name": "harness2",
-        "full_name": "google-research/harness2",
-        "html_url": "https://github.com/google-research/harness2",
-        "description": null,
-        "stargazers_count": 33372,
-        "language": "Python",
-        "owner": {
-          "login": "google-research",
-          "avatar_url": "https://avatars.githubusercontent.com/u/43830688?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "Harness2",
-        "features": "A research-oriented tool developed by Google Research. It provides advanced infrastructure for experimental testing and model orchestration.",
-        "applications": "Primarily intended for researchers and developers working on AI model experimentation and evaluation pipelines."
-      },
-      {
-        "rank": 12,
-        "name": "rattle",
-        "full_name": "anthropics/rattle",
-        "html_url": "https://github.com/anthropics/rattle",
-        "description": null,
-        "stargazers_count": 33304,
-        "language": "Rust",
-        "owner": {
-          "login": "anthropics",
-          "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "Rattle",
-        "features": "A project maintained by Anthropic written in Rust. It serves as a tool designed for system-level integration or AI interaction workflows.",
-        "applications": "Useful for developers working within the Anthropic ecosystem who need high-performance Rust tools for their AI-driven applications."
-      }
-    ],
-    "year": [
-      {
-        "rank": 1,
-        "name": "rea",
-        "full_name": "morluto/rea",
-        "html_url": "https://github.com/morluto/rea",
-        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stargazers_count": 510957,
-        "language": "TypeScript",
-        "owner": {
-          "login": "morluto",
-          "avatar_url": "https://avatars.githubusercontent.com/u/76467478?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "rea",
-        "features": "A comprehensive reverse engineering tool designed to analyze everything from application behavior to low-level native binaries. It provides advanced utilities for deep inspection and reimagining software internal logic.",
-        "applications": "Ideal for security researchers and software analysts who need to deconstruct proprietary binaries or understand complex application workflows."
-      },
-      {
-        "rank": 2,
-        "name": "skills",
-        "full_name": "mattpocock/skills",
-        "html_url": "https://github.com/mattpocock/skills",
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "stargazers_count": 357602,
-        "language": "Shell",
-        "owner": {
-          "login": "mattpocock",
-          "avatar_url": "https://avatars.githubusercontent.com/u/28293365?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "skills",
-        "features": "A collection of specialized operational skills and configurations designed for professional software engineers. These tools are curated from the creator's personal agent directory to improve daily development efficiency.",
-        "applications": "Engineers can use these scripts and configurations to automate routine tasks and enhance the capability of their local coding agent environments."
-      },
-      {
-        "rank": 3,
-        "name": "ECC",
-        "full_name": "affaan-m/ECC",
-        "html_url": "https://github.com/affaan-m/ECC",
-        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stargazers_count": 329060,
-        "language": "JavaScript",
-        "owner": {
-          "login": "affaan-m",
-          "avatar_url": "https://avatars.githubusercontent.com/u/124439313?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "ECC",
-        "features": "An agent harness performance optimization system focusing on instincts, memory, security, and research-driven development. It provides a structured environment to enhance the reliability and efficiency of AI coding agents.",
-        "applications": "Designed for developers using tools like Claude Code, Cursor, or Codex who want to improve the quality and reasoning capabilities of their autonomous agents."
-      },
-      {
-        "rank": 4,
-        "name": "deepseek-harness",
-        "full_name": "deepseek-ai/deepseek-harness",
-        "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-        "description": "DeepSeek Harness: Everything is a Plugin.",
-        "stargazers_count": 300410,
-        "language": "TypeScript",
-        "owner": {
-          "login": "deepseek-ai",
-          "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "deepseek-harness",
-        "features": "A flexible framework built on the principle that 'everything is a plugin'. It enables highly modular and extensible agent workflows through a unified TypeScript interface.",
-        "applications": "Developers building AI agent ecosystems who need a plug-and-play architecture for incorporating diverse features and AI models."
-      },
-      {
-        "rank": 5,
-        "name": "andrej-karpathy-skills",
-        "full_name": "multica-ai/andrej-karpathy-skills",
-        "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
-        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-        "stargazers_count": 243219,
-        "language": null,
-        "owner": {
-          "login": "multica-ai",
-          "avatar_url": "https://avatars.githubusercontent.com/u/254743058?v=4"
-        },
-        "license": null,
-        "translatedName": "andrej-karpathy-skills",
-        "features": "A specialized CLAUDE.md file configuration inspired by Andrej Karpathy's expert observations on common pitfalls in LLM-driven coding. It forces AI agents to adhere to best practices to avoid hallucinated or sub-optimal code.",
-        "applications": "Useful for developers using Claude Code who want to enforce high-quality coding standards and reduce common AI errors during automated development tasks."
-      },
-      {
-        "rank": 6,
-        "name": "ponytail",
-        "full_name": "DietrichGebert/ponytail",
-        "html_url": "https://github.com/DietrichGebert/ponytail",
-        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stargazers_count": 219787,
-        "language": "JavaScript",
-        "owner": {
-          "login": "DietrichGebert",
-          "avatar_url": "https://avatars.githubusercontent.com/u/137048761?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "ponytail",
-        "features": "An agent optimization tool that influences AI to adopt a minimalist, highly efficient 'lazy' development philosophy. It prioritizes reusing existing code and writing the least amount of new code possible.",
-        "applications": "Perfect for senior developers who want their coding agents to focus on simplicity and maintainability, avoiding unnecessary over-engineering."
-      },
-      {
-        "rank": 7,
-        "name": "orca",
-        "full_name": "stablyai/orca",
-        "html_url": "https://github.com/stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stargazers_count": 213723,
-        "language": "TypeScript",
-        "owner": {
-          "login": "stablyai",
-          "avatar_url": "https://avatars.githubusercontent.com/u/127256420?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "orca",
-        "features": "A platform that allows users to manage a fleet of various AI bots across multiple platforms including desktop, mobile, and remote runtimes. It simplifies the deployment and orchestration of tools like Claude Code, Grok, and Codex.",
-        "applications": "Designed for power users or teams who need to centralize the management of different coding agents across multiple devices and environments."
-      },
-      {
-        "rank": 8,
-        "name": "claw-code",
-        "full_name": "ultraworkers/claw-code",
-        "html_url": "https://github.com/ultraworkers/claw-code",
-        "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-        "stargazers_count": 194077,
-        "language": "Rust",
-        "owner": {
-          "login": "ultraworkers",
-          "avatar_url": "https://avatars.githubusercontent.com/u/272961631?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "claw-code",
-        "features": "An innovative agent-managed museum exhibit project developed entirely in Rust. It serves as a proof of concept for autonomous development where agents manage the creation and maintenance of software without human intervention.",
-        "applications": "Suitable for researchers and enthusiasts exploring the limits of autonomous AI development and agent-led project lifecycle management."
-      },
-      {
-        "rank": 9,
-        "name": "graphify",
-        "full_name": "Graphify-Labs/graphify",
-        "html_url": "https://github.com/Graphify-Labs/graphify",
-        "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stargazers_count": 165006,
-        "language": "Python",
-        "owner": {
-          "login": "Graphify-Labs",
-          "avatar_url": "https://avatars.githubusercontent.com/u/297659074?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "graphify",
-        "features": "Transforms diverse codebase assets including docs, SQL schemas, and configs into a queryable knowledge graph. It uses deterministic AST parsing instead of vector stores to provide precise, explainable code relationships.",
-        "applications": "Enables developers and AI agents to perform complex, accurate queries on large codebases to better understand architectural dependencies."
-      },
-      {
-        "rank": 10,
-        "name": "awesome-design-md",
-        "full_name": "VoltAgent/awesome-design-md",
-        "html_url": "https://github.com/VoltAgent/awesome-design-md",
-        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "stargazers_count": 146407,
-        "language": null,
-        "owner": {
-          "login": "VoltAgent",
-          "avatar_url": "https://avatars.githubusercontent.com/u/201282378?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "awesome-design-md",
-        "features": "A curated library of DESIGN.md files inspired by popular design systems. It provides standardized references that coding agents can read to generate consistent and professional UI layouts.",
-        "applications": "Helpful for frontend developers who want to ensure their AI-generated UIs align with established design language and professional branding."
-      },
-      {
-        "rank": 11,
-        "name": "gstack",
-        "full_name": "garrytan/gstack",
-        "html_url": "https://github.com/garrytan/gstack",
-        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stargazers_count": 145823,
-        "language": "TypeScript",
-        "owner": {
-          "login": "garrytan",
-          "avatar_url": "https://avatars.githubusercontent.com/u/19957?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "gstack",
-        "features": "A verification and safety suite designed to ensure the reliability of code written by AI agents. It includes features for PR evidence generation, destructive command guards, and automated QA processes.",
-        "applications": "Ideal for teams using AI coding assistants who need to add a layer of safety, peer-review evidence, and quality control before shipping agent-written code."
-      },
-      {
-        "rank": 12,
-        "name": "VoiceStudio",
-        "full_name": "debpalash/VoiceStudio",
-        "html_url": "https://github.com/debpalash/VoiceStudio",
-        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "stargazers_count": 135706,
-        "language": "Python",
-        "owner": {
-          "login": "debpalash",
-          "avatar_url": "https://avatars.githubusercontent.com/u/4178343?v=4"
-        },
-        "license": {
-          "name": "GNU Affero General Public License v3.0",
-          "spdx_id": "AGPL-3.0"
-        },
-        "translatedName": "VoiceStudio",
-        "features": "A fully local, open-source alternative to ElevenLabs that supports voice cloning, dubbing, and dictation. It features broad language support with capabilities for transcription and audiobook creation.",
-        "applications": "Perfect for content creators and developers who require high-quality, privacy-focused voice processing tools that run entirely on local hardware."
-      }
-    ],
-    "audio_video": [
-      {
-        "rank": 1,
-        "name": "freefall",
-        "full_name": "walidboulanouar/freefall",
-        "html_url": "https://github.com/walidboulanouar/freefall",
-        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "stargazers_count": 43776,
-        "language": "Python",
-        "owner": {
-          "login": "walidboulanouar",
-          "avatar_url": "https://avatars.githubusercontent.com/u/72222865?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "freefall",
-        "features": "A voice-activated macOS agent that enables hands-free computer control using any AI model. It features seamless integration for voice and screen interaction, allowing users to execute tasks via natural conversation.",
-        "applications": "Ideal for users seeking an open-source automation alternative to OpenAI Skydive to streamline macOS workflows through voice commands."
-      },
-      {
-        "rank": 2,
-        "name": "Filee",
-        "full_name": "KnifeLemon/Filee",
-        "html_url": "https://github.com/KnifeLemon/Filee",
-        "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
-        "stargazers_count": 39508,
-        "language": "C#",
-        "owner": {
-          "login": "KnifeLemon",
-          "avatar_url": "https://avatars.githubusercontent.com/u/13937016?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "Filee",
-        "features": "A versatile, offline file conversion tool that supports over 300 file formats including documents, media, and archives. It utilizes simple drag-and-drop functionality and operates entirely without the need for internet uploads or installed Office software.",
-        "applications": "Perfect for users who need to convert documents or media quickly and securely while maintaining complete data privacy."
-      },
-      {
-        "rank": 3,
-        "name": "Hentai-Park",
-        "full_name": "twobirdsfly/Hentai-Park",
-        "html_url": "https://github.com/twobirdsfly/Hentai-Park",
-        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "stargazers_count": 25312,
-        "language": "TypeScript",
-        "owner": {
-          "login": "twobirdsfly",
-          "avatar_url": "https://avatars.githubusercontent.com/u/96719161?v=4"
-        },
-        "license": {
-          "name": "GNU Affero General Public License v3.0",
-          "spdx_id": "AGPL-3.0"
-        },
-        "translatedName": "Hentai-Park",
-        "features": "A cross-platform aggregator for adult content including galleries, videos, audio, novels, and games. It offers robust features like unified search, customizable rankings, subscription tracking, and built-in privacy protection.",
-        "applications": "Designed for users who want a centralized and private interface to browse, consume, and manage various types of adult digital media."
-      },
-      {
-        "rank": 4,
-        "name": "rea-video",
-        "full_name": "JuneYaooo/rea-video",
-        "html_url": "https://github.com/JuneYaooo/rea-video",
-        "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-        "stargazers_count": 21898,
-        "language": "Python",
-        "owner": {
-          "login": "JuneYaooo",
-          "avatar_url": "https://avatars.githubusercontent.com/u/60815510?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "rea-video",
-        "features": "A video reverse-engineering tool that deconstructs video content shot by shot to analyze its origin. It categorizes whether segments were filmed, AI-generated, or coded, outputting detailed remaking instructions in the VIDEO.md format.",
-        "applications": "Useful for video editors, researchers, and AI enthusiasts who want to study, analyze, and learn how to recreate complex video content."
-      },
-      {
-        "rank": 5,
-        "name": "filmcraft",
-        "full_name": "storytold/filmcraft",
-        "html_url": "https://github.com/storytold/filmcraft",
-        "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
-        "stargazers_count": 20328,
-        "language": "Rust",
-        "owner": {
-          "login": "storytold",
-          "avatar_url": "https://avatars.githubusercontent.com/u/76897702?v=4"
-        },
-        "license": {
-          "name": "Apache License 2.0",
-          "spdx_id": "Apache-2.0"
-        },
-        "translatedName": "filmcraft",
-        "features": "A nonlinear video editing application built from the ground up using the Rust programming language. It focuses on providing high-performance video manipulation capabilities in an open-source ecosystem.",
-        "applications": "Best for developers and video creators looking for a performant, transparent, and hackable video editing environment."
-      },
-      {
-        "rank": 6,
-        "name": "awesome-opus5-5-videos",
-        "full_name": "yihui-dev/awesome-opus5-5-videos",
-        "html_url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
-        "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-        "stargazers_count": 18171,
-        "language": null,
-        "owner": {
-          "login": "yihui-dev",
-          "avatar_url": "https://avatars.githubusercontent.com/u/26054274?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "awesome-opus5-5-videos",
-        "features": "A curated collection of viral videos created using Claude Opus 5.5 alongside the specific prompts required to generate them. It facilitates side-by-side comparisons of original outputs and live remakes.",
-        "applications": "Provides inspiration and practical prompting examples for AI artists and creators working with advanced LLMs for video generation."
-      },
-      {
-        "rank": 7,
-        "name": "replica-skill",
-        "full_name": "Jakeschincariol/replica-skill",
-        "html_url": "https://github.com/Jakeschincariol/replica-skill",
-        "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-        "stargazers_count": 12978,
-        "language": "Python",
-        "owner": {
-          "login": "Jakeschincariol",
-          "avatar_url": "https://avatars.githubusercontent.com/u/196724947?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "replica-skill",
-        "features": "A toolkit featuring eleven Claude-based skills designed to clone, analyze, and rebuild existing applications. It automates the process of reverse engineering, bug testing, and feature refinement based on user feedback.",
-        "applications": "An essential set of tools for software developers and product managers aiming to modernize existing software or improve legacy applications."
-      },
-      {
-        "rank": 8,
-        "name": "openfilm",
-        "full_name": "openfilm/openfilm",
-        "html_url": "https://github.com/openfilm/openfilm",
-        "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-        "stargazers_count": 11336,
-        "language": "JavaScript",
-        "owner": {
-          "login": "openfilm",
-          "avatar_url": "https://avatars.githubusercontent.com/u/336853193?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "openfilm",
-        "features": "An AI-powered video agent framework that transforms generic coding agents into specialized video-editing agents. It includes robust editing tools to allow users to modify, refine, and customize the generated video output.",
-        "applications": "Useful for developers creating AI agents that need to generate, manipulate, and deliver cinematic or informational video content."
-      },
-      {
-        "rank": 9,
-        "name": "popost",
-        "full_name": "PopostAI/popost",
-        "html_url": "https://github.com/PopostAI/popost",
-        "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-        "stargazers_count": 11257,
-        "language": "TypeScript",
-        "owner": {
-          "login": "PopostAI",
-          "avatar_url": "https://avatars.githubusercontent.com/u/357261964?v=4"
-        },
-        "license": {
-          "name": "Other",
-          "spdx_id": "NOASSERTION"
-        },
-        "translatedName": "popost",
-        "features": "An AI-driven platform for remaking viral content from over 10 major social platforms into editable projects. It provides access to over 200 templates and supports integration with various AI agents for local execution.",
-        "applications": "Tailored for social media managers and content creators who need to repurpose viral content efficiently using AI automation."
-      },
-      {
-        "rank": 10,
-        "name": "universal-modder",
-        "full_name": "rehan-remade/universal-modder",
-        "html_url": "https://github.com/rehan-remade/universal-modder",
-        "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-        "stargazers_count": 10355,
-        "language": "Python",
-        "owner": {
-          "login": "rehan-remade",
-          "avatar_url": "https://avatars.githubusercontent.com/u/173837546?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "universal-modder",
-        "features": "A comprehensive toolset for PC gaming modification that leverages Claude Code and MCP to automate game analysis. Capabilities include reverse engineering, generating game assets like art or audio, and performing in-game testing.",
-        "applications": "A powerful utility for modders and game developers who want to streamline the process of updating or modifying PC games with AI assistance."
-      },
-      {
-        "rank": 11,
-        "name": "huashu-art-motion",
-        "full_name": "alchaincyf/huashu-art-motion",
-        "html_url": "https://github.com/alchaincyf/huashu-art-motion",
-        "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-        "stargazers_count": 9112,
-        "language": "JavaScript",
-        "owner": {
-          "login": "alchaincyf",
-          "avatar_url": "https://avatars.githubusercontent.com/u/127714341?v=4"
-        },
-        "license": {
-          "name": "MIT License",
-          "spdx_id": "MIT"
-        },
-        "translatedName": "huashu-art-motion",
-        "features": "An artistic animation skill that applies 35 unique art styles and 9 distinct narrative grammars. It allows users to bring static illustrations to life through programmatic animation controls.",
-        "applications": "Designed for digital artists and designers looking to add sophisticated motion and storytelling elements to their artwork via code."
-      },
-      {
-        "rank": 12,
         "name": "opensky",
         "full_name": "saadkamal/opensky",
         "html_url": "https://github.com/saadkamal/opensky",
         "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-        "stargazers_count": 8558,
+        "stargazers_count": 10332,
         "language": "JavaScript",
         "owner": {
           "login": "saadkamal",
@@ -1198,8 +401,811 @@
           "spdx_id": "MIT"
         },
         "translatedName": "opensky",
-        "features": "A cross-platform desktop control agent that serves as an alternative to OpenAI Skydive, supporting macOS, Windows, and Linux. It enables control via voice or text using models like ChatGPT, Gemini, or local models via Ollama.",
-        "applications": "Ideal for power users who want a flexible, cross-platform voice control interface that respects privacy by allowing local AI model execution."
+        "features": "A cross-platform desktop agent that supports voice or text-based control using models like ChatGPT, Gemini, or local models via Ollama and Whisper. It provides a flexible interface for cross-platform automation.",
+        "applications": "Useful for users across macOS, Windows, and Linux who want a private, customizable AI assistant to help manage desktop tasks."
+      },
+      {
+        "rank": 9,
+        "name": "Game-Anything",
+        "full_name": "HKUDS/Game-Anything",
+        "html_url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stargazers_count": 10309,
+        "language": "JavaScript",
+        "owner": {
+          "login": "HKUDS",
+          "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "Game-Anything",
+        "features": "A platform that integrates interactive gaming elements with educational objectives. It aims to make the learning process engaging through game-based mechanics.",
+        "applications": "Best for educators and students looking for interactive, game-oriented tools to facilitate self-paced learning."
+      },
+      {
+        "rank": 10,
+        "name": "all-uncensored-ai",
+        "full_name": "51bodila/all-uncensored-ai",
+        "html_url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stargazers_count": 10227,
+        "language": "Python",
+        "owner": {
+          "login": "51bodila",
+          "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "all-uncensored-ai",
+        "features": "A command-line tool that automates the deployment and tuning of uncensored AI models on local devices. It leverages Ollama to provide a seamless, private, and offline-first experience.",
+        "applications": "Designed for privacy-conscious users who want easy access to unfiltered, local AI models on their own hardware."
+      },
+      {
+        "rank": 11,
+        "name": "humanoit",
+        "full_name": "azakhary/humanoit",
+        "html_url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stargazers_count": 9476,
+        "language": "JavaScript",
+        "owner": {
+          "login": "azakhary",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2115888?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "humanoit",
+        "features": "A comprehensive open-source 3D character creation tool. It supports sculpting for faces and bodies, grooming hair with strands, and detailed garment design.",
+        "applications": "A powerful toolkit for 3D artists and character designers who need an integrated environment for creating and animating digital avatars."
+      },
+      {
+        "rank": 12,
+        "name": "bloodshot",
+        "full_name": "anomalyco/bloodshot",
+        "html_url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stargazers_count": 9241,
+        "language": "C",
+        "owner": {
+          "login": "anomalyco",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "bloodshot",
+        "features": "A code-first film production studio built using the Blood programming language. It leverages high-performance code to manage cinematic workflows and scene composition.",
+        "applications": "Targeted at tech-savvy filmmakers and technical directors who want to control film production pipelines programmatically."
+      }
+    ],
+    "three_months": [
+      {
+        "rank": 1,
+        "name": "dsh-Go",
+        "full_name": "ccch1mneyyy/dsh-Go",
+        "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "stargazers_count": 89005,
+        "language": "Dart",
+        "owner": {
+          "login": "ccch1mneyyy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/268149062?v=4"
+        },
+        "license": {
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
+        },
+        "translatedName": "dsh-Go",
+        "features": "A mobile agent application that enables users to run DeepSeek, Claude, and Codex models directly on their smartphones. It supports local execution and provides remote control capabilities for your desktop computer.",
+        "applications": "Ideal for users who want to leverage powerful AI assistants on the go while maintaining the ability to control their desktop environment remotely."
+      },
+      {
+        "rank": 2,
+        "name": "cleanyourtv",
+        "full_name": "Gathin23/cleanyourtv",
+        "html_url": "https://github.com/Gathin23/cleanyourtv",
+        "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+        "stargazers_count": 68172,
+        "language": "Python",
+        "owner": {
+          "login": "Gathin23",
+          "avatar_url": "https://avatars.githubusercontent.com/u/94786511?v=4"
+        },
+        "license": {
+          "name": "Other",
+          "spdx_id": "NOASSERTION"
+        },
+        "translatedName": "CleanYourTV",
+        "features": "A Python-based utility that removes unwanted bloatware from Android or Google TV devices over a Wi-Fi connection. It transforms the standard interface into a clean, minimalist experience similar to Apple TV.",
+        "applications": "Perfect for users looking to optimize their smart TV performance and simplify their user interface by removing manufacturer-preinstalled junk apps."
+      },
+      {
+        "rank": 3,
+        "name": "ARTEX",
+        "full_name": "BaaRai/ARTEX",
+        "html_url": "https://github.com/BaaRai/ARTEX",
+        "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+        "stargazers_count": 62002,
+        "language": "Go",
+        "owner": {
+          "login": "BaaRai",
+          "avatar_url": "https://avatars.githubusercontent.com/u/130491490?v=4"
+        },
+        "license": {
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
+        },
+        "translatedName": "ARTEX",
+        "features": "A self-hosted autonomous penetration testing platform featuring deterministic Go verifiers and isolated sandboxes. It allows users to generate and replay proof bundles for security assessments.",
+        "applications": "Designed for security professionals and ethical hackers who need an automated, reliable, and isolated environment for penetration testing."
+      },
+      {
+        "rank": 4,
+        "name": "craft-anything",
+        "full_name": "storytold/craft-anything",
+        "html_url": "https://github.com/storytold/craft-anything",
+        "description": "Craft Anything: understand how any software works, and craft your own.",
+        "stargazers_count": 58657,
+        "language": "Rust",
+        "owner": {
+          "login": "storytold",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76897702?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "Craft Anything",
+        "features": "A project built in Rust designed to help developers understand the internals of software systems. It provides tools to deconstruct and reconstruct software components for custom implementations.",
+        "applications": "Useful for developers seeking to reverse-engineer software logic and learn how to build modular, customizable software architectures."
+      },
+      {
+        "rank": 5,
+        "name": "freefall",
+        "full_name": "walidboulanouar/freefall",
+        "html_url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stargazers_count": 48831,
+        "language": "Python",
+        "owner": {
+          "login": "walidboulanouar",
+          "avatar_url": "https://avatars.githubusercontent.com/u/72222865?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "Freefall",
+        "features": "An open-source voice and screen-based agent for macOS that serves as an alternative to OpenAI Skydive. It provides seamless interaction with any AI model through voice-to-action capabilities.",
+        "applications": "Great for macOS users who want to build a customized, hands-free AI agent workflow that works with their preferred LLMs."
+      },
+      {
+        "rank": 6,
+        "name": "Argus",
+        "full_name": "Ray-lea/Argus",
+        "html_url": "https://github.com/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "stargazers_count": 47722,
+        "language": "Rust",
+        "owner": {
+          "login": "Ray-lea",
+          "avatar_url": "https://avatars.githubusercontent.com/u/101520596?v=4"
+        },
+        "license": {
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
+        },
+        "translatedName": "Argus",
+        "features": "A modern, high-performance task manager for Windows built using Rust and the GPUI framework. It offers a sleek, responsive interface compared to the traditional task manager.",
+        "applications": "Suitable for Windows power users and enthusiasts who want a faster, more visually appealing alternative to the default system monitor."
+      },
+      {
+        "rank": 7,
+        "name": "sculta",
+        "full_name": "wrong-nebula/sculta",
+        "html_url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stargazers_count": 43776,
+        "language": "Rust",
+        "owner": {
+          "login": "wrong-nebula",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "Sculta",
+        "features": "A lightweight 1.2 MB 3D modeling engine written in pure Rust that functions as a headless alternative to Blender. It includes B-rep modeling capabilities, a CLI interface, and MCP server support for AI integration.",
+        "applications": "Ideal for AI agents requiring 3D modeling capabilities without the overhead of heavy GUI applications like Blender."
+      },
+      {
+        "rank": 8,
+        "name": "unslop",
+        "full_name": "heydamir/unslop",
+        "html_url": "https://github.com/heydamir/unslop",
+        "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+        "stargazers_count": 36389,
+        "language": "JavaScript",
+        "owner": {
+          "login": "heydamir",
+          "avatar_url": "https://avatars.githubusercontent.com/u/97800728?v=4"
+        },
+        "license": {
+          "name": "Creative Commons Attribution 4.0 International",
+          "spdx_id": "CC-BY-4.0"
+        },
+        "translatedName": "Unslop",
+        "features": "A specialized Claude skill that automatically transforms generic AI-generated, 'vibecoded' user interfaces into professionally designed layouts. It streamlines the process of refining AI design prototypes.",
+        "applications": "Highly beneficial for frontend developers and designers who need to rapidly iterate on AI-generated UI prototypes and turn them into production-ready designs."
+      },
+      {
+        "rank": 9,
+        "name": "blood",
+        "full_name": "anomalyco/blood",
+        "html_url": "https://github.com/anomalyco/blood",
+        "description": "A stupidly fast language for building anything.",
+        "stargazers_count": 36237,
+        "language": "C",
+        "owner": {
+          "login": "anomalyco",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "Blood",
+        "features": "A C-based programming language engineered for high-performance and extremely fast execution speeds. It is designed to be a versatile language capable of building a wide range of software applications.",
+        "applications": "Intended for systems programmers and developers who prioritize raw performance and need a low-level, high-efficiency language."
+      },
+      {
+        "rank": 10,
+        "name": "rattle",
+        "full_name": "anthropics/rattle",
+        "html_url": "https://github.com/anthropics/rattle",
+        "description": null,
+        "stargazers_count": 34875,
+        "language": "Rust",
+        "owner": {
+          "login": "anthropics",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "Rattle",
+        "features": "A high-performance tool developed in Rust, focusing on computational efficiency and memory safety. It leverages the speed and concurrency features inherent to the Rust programming language.",
+        "applications": "Targeted at developers working on high-performance systems or resource-constrained environments where efficiency is paramount."
+      },
+      {
+        "rank": 11,
+        "name": "Arke",
+        "full_name": "Koimsurai/Arke",
+        "html_url": "https://github.com/Koimsurai/Arke",
+        "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+        "stargazers_count": 34689,
+        "language": "Rust",
+        "owner": {
+          "login": "Koimsurai",
+          "avatar_url": "https://avatars.githubusercontent.com/u/132542914?v=4"
+        },
+        "license": {
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
+        },
+        "translatedName": "Arke",
+        "features": "A fast and visually clean file explorer for Windows, built with Rust and the GPUI toolkit. It is optimized to provide a lag-free experience for local file management.",
+        "applications": "Designed for Windows users who are tired of sluggish file management and want a modern, snappy alternative to the default Windows Explorer."
+      },
+      {
+        "rank": 12,
+        "name": "harness2",
+        "full_name": "google-research/harness2",
+        "html_url": "https://github.com/google-research/harness2",
+        "description": null,
+        "stargazers_count": 34551,
+        "language": "Python",
+        "owner": {
+          "login": "google-research",
+          "avatar_url": "https://avatars.githubusercontent.com/u/43830688?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "Harness2",
+        "features": "A Python-based framework developed by Google Research, designed for building and managing complex AI agent workflows. It provides the underlying infrastructure necessary for automated task execution.",
+        "applications": "Useful for researchers and engineers developing sophisticated AI agent systems that require robust and scalable frameworks for execution."
+      }
+    ],
+    "year": [
+      {
+        "rank": 1,
+        "name": "rea",
+        "full_name": "morluto/rea",
+        "html_url": "https://github.com/morluto/rea",
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "stargazers_count": 519728,
+        "language": "TypeScript",
+        "owner": {
+          "login": "morluto",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76467478?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "rea",
+        "features": "A comprehensive reverse engineering toolkit designed to analyze app behavior and native binaries. It provides modular utilities to deconstruct complex software architectures.",
+        "applications": "Ideal for security researchers and reverse engineers aiming to audit application logic and identify vulnerabilities in proprietary software."
+      },
+      {
+        "rank": 2,
+        "name": "skills",
+        "full_name": "mattpocock/skills",
+        "html_url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "stargazers_count": 365084,
+        "language": "Shell",
+        "owner": {
+          "login": "mattpocock",
+          "avatar_url": "https://avatars.githubusercontent.com/u/28293365?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "skills",
+        "features": "A curated collection of professional-grade shell scripts and automation workflows. It serves as a repository for high-efficiency agentic tool configurations.",
+        "applications": "Designed for software engineers looking to optimize their development environments and automate repetitive CLI tasks."
+      },
+      {
+        "rank": 3,
+        "name": "ECC",
+        "full_name": "affaan-m/ECC",
+        "html_url": "https://github.com/affaan-m/ECC",
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "stargazers_count": 333232,
+        "language": "JavaScript",
+        "owner": {
+          "login": "affaan-m",
+          "avatar_url": "https://avatars.githubusercontent.com/u/124439313?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "ECC",
+        "features": "A performance optimization harness built for AI agents that integrates memory, security, and research-driven development. It enhances the capabilities of platforms like Claude Code and Cursor.",
+        "applications": "Used by AI developers to improve the accuracy, reliability, and security posture of autonomous coding agents."
+      },
+      {
+        "rank": 4,
+        "name": "deepseek-harness",
+        "full_name": "deepseek-ai/deepseek-harness",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness",
+        "description": "DeepSeek Harness: Everything is a Plugin.",
+        "stargazers_count": 303836,
+        "language": "TypeScript",
+        "owner": {
+          "login": "deepseek-ai",
+          "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "deepseek-harness",
+        "features": "A modular framework built on a plugin-based architecture, allowing for extensive customization of DeepSeek-powered tools. It provides a standardized interface for extending agent functionalities.",
+        "applications": "Useful for developers building custom AI workflows who need a flexible way to add plugins to their existing agent deployments."
+      },
+      {
+        "rank": 5,
+        "name": "andrej-karpathy-skills",
+        "full_name": "multica-ai/andrej-karpathy-skills",
+        "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "stargazers_count": 244578,
+        "language": null,
+        "owner": {
+          "login": "multica-ai",
+          "avatar_url": "https://avatars.githubusercontent.com/u/254743058?v=4"
+        },
+        "license": null,
+        "translatedName": "andrej-karpathy-skills",
+        "features": "A specialized CLAUDE.md configuration file designed to refine AI coding behavior based on Karpathy's expert insights. It mitigates common pitfalls in LLM-generated code.",
+        "applications": "Perfect for users of Claude Code who want to enforce high-quality coding standards and improve output consistency during software development."
+      },
+      {
+        "rank": 6,
+        "name": "orca",
+        "full_name": "stablyai/orca",
+        "html_url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "stargazers_count": 230201,
+        "language": "TypeScript",
+        "owner": {
+          "login": "stablyai",
+          "avatar_url": "https://avatars.githubusercontent.com/u/127256420?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "orca",
+        "features": "A fleet management system that allows users to run multiple AI bots across desktop, mobile, and remote environments under a single subscription. It enables seamless cross-platform agent execution.",
+        "applications": "Ideal for power users who need unified, on-the-go access to various AI coding and assistance services."
+      },
+      {
+        "rank": 7,
+        "name": "ponytail",
+        "full_name": "DietrichGebert/ponytail",
+        "html_url": "https://github.com/DietrichGebert/ponytail",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "stargazers_count": 223989,
+        "language": "JavaScript",
+        "owner": {
+          "login": "DietrichGebert",
+          "avatar_url": "https://avatars.githubusercontent.com/u/137048761?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "ponytail",
+        "features": "An agent philosophy implementation that prioritizes minimalist code generation, mimicking the approach of a pragmatic senior developer. It discourages unnecessary code bloat.",
+        "applications": "Suitable for developers who want their AI agents to suggest cleaner, more efficient, and easier-to-maintain code solutions."
+      },
+      {
+        "rank": 8,
+        "name": "claw-code",
+        "full_name": "ultraworkers/claw-code",
+        "html_url": "https://github.com/ultraworkers/claw-code",
+        "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+        "stargazers_count": 194015,
+        "language": "Rust",
+        "owner": {
+          "login": "ultraworkers",
+          "avatar_url": "https://avatars.githubusercontent.com/u/272961631?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "claw-code",
+        "features": "A fully autonomous museum exhibit system built with Rust that operates without any human intervention. It leverages advanced agentic coding frameworks to maintain itself.",
+        "applications": "A novel demonstration of zero-touch automated systems for creative technology and digital exhibit installations."
+      },
+      {
+        "rank": 9,
+        "name": "graphify",
+        "full_name": "Graphify-Labs/graphify",
+        "html_url": "https://github.com/Graphify-Labs/graphify",
+        "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+        "stargazers_count": 168202,
+        "language": "Python",
+        "owner": {
+          "login": "Graphify-Labs",
+          "avatar_url": "https://avatars.githubusercontent.com/u/297659074?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "graphify",
+        "features": "A tool that converts entire codebases and documentation into queryable knowledge graphs using local deterministic parsing. It eliminates the need for external vector databases.",
+        "applications": "Great for large-scale enterprise development where teams need a deep, context-aware understanding of complex code relationships and documentation."
+      },
+      {
+        "rank": 10,
+        "name": "awesome-design-md",
+        "full_name": "VoltAgent/awesome-design-md",
+        "html_url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "stargazers_count": 150431,
+        "language": null,
+        "owner": {
+          "login": "VoltAgent",
+          "avatar_url": "https://avatars.githubusercontent.com/u/201282378?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "awesome-design-md",
+        "features": "A repository of design system specifications that helps AI agents understand and replicate specific UI design patterns. It allows for consistent UI generation based on established brand guidelines.",
+        "applications": "Helps frontend developers and UI designers automate the generation of matching components and design systems using AI agents."
+      },
+      {
+        "rank": 11,
+        "name": "gstack",
+        "full_name": "garrytan/gstack",
+        "html_url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "stargazers_count": 146912,
+        "language": "TypeScript",
+        "owner": {
+          "login": "garrytan",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19957?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "gstack",
+        "features": "A safety and quality assurance layer for agent-written code that includes destructive-command guards and evidence-based PR generation. It focuses on shipping trustworthy, AI-generated software.",
+        "applications": "Essential for teams integrating AI agents into production pipelines where safety, auditability, and code reliability are mandatory."
+      },
+      {
+        "rank": 12,
+        "name": "VoiceStudio",
+        "full_name": "debpalash/VoiceStudio",
+        "html_url": "https://github.com/debpalash/VoiceStudio",
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "stargazers_count": 139424,
+        "language": "Python",
+        "owner": {
+          "login": "debpalash",
+          "avatar_url": "https://avatars.githubusercontent.com/u/4178343?v=4"
+        },
+        "license": {
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
+        },
+        "translatedName": "VoiceStudio",
+        "features": "A comprehensive local-first voice toolkit supporting cloning, dubbing, and transcription across hundreds of languages. It functions as a complete open-source alternative to ElevenLabs.",
+        "applications": "Used by content creators and developers who require private, high-quality, and scalable voice synthesis and audio processing tools."
+      }
+    ],
+    "audio_video": [
+      {
+        "rank": 1,
+        "name": "freefall",
+        "full_name": "walidboulanouar/freefall",
+        "html_url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stargazers_count": 48831,
+        "language": "Python",
+        "owner": {
+          "login": "walidboulanouar",
+          "avatar_url": "https://avatars.githubusercontent.com/u/72222865?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "freefall",
+        "features": "A voice and screen control agent for macOS designed to work with various LLMs. It features an intuitive interface where users can trigger actions through spoken commands or clicks.",
+        "applications": "Ideal for users looking for an open-source alternative to OpenAI's Skydive to automate desktop workflows and boost productivity."
+      },
+      {
+        "rank": 2,
+        "name": "Hentai-Park",
+        "full_name": "twobirdsfly/Hentai-Park",
+        "html_url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "stargazers_count": 26560,
+        "language": "TypeScript",
+        "owner": {
+          "login": "twobirdsfly",
+          "avatar_url": "https://avatars.githubusercontent.com/u/96719161?v=4"
+        },
+        "license": {
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0"
+        },
+        "translatedName": "Hentai-Park",
+        "features": "A cross-platform aggregator for adult media including images, videos, audio, and games. It supports unified searching, leaderboard tracking, subscription management, and secure offline playback.",
+        "applications": "Useful for individuals seeking a comprehensive, privacy-focused centralized hub to manage and consume multi-format adult content."
+      },
+      {
+        "rank": 3,
+        "name": "rea-video",
+        "full_name": "JuneYaooo/rea-video",
+        "html_url": "https://github.com/JuneYaooo/rea-video",
+        "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+        "stargazers_count": 23524,
+        "language": "Python",
+        "owner": {
+          "login": "JuneYaooo",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60815510?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "rea-video",
+        "features": "An analysis tool that reverse-engineers videos shot-by-shot to determine if they are filmed, AI-generated, or code-based. It provides detailed breakdowns and remake instructions in a standardized VIDEO.md format.",
+        "applications": "Perfect for video editors, content creators, and researchers who want to deconstruct video production techniques and learn how to reproduce specific styles."
+      },
+      {
+        "rank": 4,
+        "name": "tinyasr",
+        "full_name": "dkaraush/tinyasr",
+        "html_url": "https://github.com/dkaraush/tinyasr",
+        "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+        "stargazers_count": 16390,
+        "language": "HTML",
+        "owner": {
+          "login": "dkaraush",
+          "avatar_url": "https://avatars.githubusercontent.com/u/10834227?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "tinyasr",
+        "features": "A lightweight speech recognition library offering quantized INT4 models for 75 languages. It maintains high accuracy while keeping download sizes between 30–38 MiB per model for cross-device compatibility.",
+        "applications": "Best for developers building offline or resource-constrained voice applications on mobile, desktop, or web environments."
+      },
+      {
+        "rank": 5,
+        "name": "popost",
+        "full_name": "PopostAI/popost",
+        "html_url": "https://github.com/PopostAI/popost",
+        "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+        "stargazers_count": 14384,
+        "language": "TypeScript",
+        "owner": {
+          "login": "PopostAI",
+          "avatar_url": "https://avatars.githubusercontent.com/u/357261964?v=4"
+        },
+        "license": {
+          "name": "Other",
+          "spdx_id": "NOASSERTION"
+        },
+        "translatedName": "popost",
+        "features": "An AI-agent powered tool that transforms viral content links from platforms like TikTok and YouTube into editable projects. It includes over 200 templates and supports multiple AI agents like Claude Code for local execution.",
+        "applications": "Designed for social media managers and content creators who need to quickly adapt viral trends into high-quality, customized video and image posts."
+      },
+      {
+        "rank": 6,
+        "name": "openfilm",
+        "full_name": "openfilm/openfilm",
+        "html_url": "https://github.com/openfilm/openfilm",
+        "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+        "stargazers_count": 13063,
+        "language": "JavaScript",
+        "owner": {
+          "login": "openfilm",
+          "avatar_url": "https://avatars.githubusercontent.com/u/336853193?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "openfilm",
+        "features": "An open-source AI video agent that enhances existing coding agents with video creation capabilities. It provides built-in editors to allow users to modify AI-generated video outputs directly.",
+        "applications": "Useful for developers and automated content creators who need a programmable, editable interface for generating and refining AI video assets."
+      },
+      {
+        "rank": 7,
+        "name": "raea",
+        "full_name": "shinyobjectz/raea",
+        "html_url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "stargazers_count": 10377,
+        "language": "TypeScript",
+        "owner": {
+          "login": "shinyobjectz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198368214?v=4"
+        },
+        "license": {
+          "name": "Other",
+          "spdx_id": "NOASSERTION"
+        },
+        "translatedName": "raea (Render Anything Engine)",
+        "features": "A TypeScript-based engine for rendering videos, motion graphics, 3D scenes, and games. It leverages local GPU resources and integrates with Solid and Three.js to provide programmable visual output.",
+        "applications": "Ideal for developers and digital artists who want to generate complex, data-driven visual media or interactive 3D experiences using code."
+      },
+      {
+        "rank": 8,
+        "name": "opensky",
+        "full_name": "saadkamal/opensky",
+        "html_url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stargazers_count": 10332,
+        "language": "JavaScript",
+        "owner": {
+          "login": "saadkamal",
+          "avatar_url": "https://avatars.githubusercontent.com/u/4406511?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "opensky",
+        "features": "A cross-platform alternative to OpenAI Skydive that provides voice and text control over the desktop. It supports cloud-based models like ChatGPT and Gemini, or privacy-focused offline operation via Ollama and Whisper.",
+        "applications": "Designed for power users who want hands-free control of their computer using the latest AI models without being locked into a single provider."
+      },
+      {
+        "rank": 9,
+        "name": "huashu-art-motion",
+        "full_name": "alchaincyf/huashu-art-motion",
+        "html_url": "https://github.com/alchaincyf/huashu-art-motion",
+        "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+        "stargazers_count": 9393,
+        "language": "JavaScript",
+        "owner": {
+          "login": "alchaincyf",
+          "avatar_url": "https://avatars.githubusercontent.com/u/127714341?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "huashu-art-motion",
+        "features": "A specialized skill for art-based animation that offers 35 distinct art styles and 9 commentary syntax options. It enables the transformation of static artwork into motion graphics through programmed animation logic.",
+        "applications": "Suitable for designers and digital artists looking to add stylistic, programmatic movement to static illustrations or creative projects."
+      },
+      {
+        "rank": 10,
+        "name": "ACE-Music-V1-Flash",
+        "full_name": "ACE-Music/ACE-Music-V1-Flash",
+        "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "stargazers_count": 9226,
+        "language": "JavaScript",
+        "owner": {
+          "login": "ACE-Music",
+          "avatar_url": "https://avatars.githubusercontent.com/u/209436471?v=4"
+        },
+        "license": {
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0"
+        },
+        "translatedName": "ACE-Music-V1-Flash",
+        "features": "A text-to-music generation tool capable of streaming full songs faster than real-time playback. It utilizes a looped 2B language model, a diffusion transformer (DiT), and an audio decoder compatible with MLX, PyTorch, and C++.",
+        "applications": "Useful for music producers and enthusiasts who need rapid, high-quality audio generation directly on their own local hardware."
+      },
+      {
+        "rank": 11,
+        "name": "prism-download-manager",
+        "full_name": "FortoGraphy/prism-download-manager",
+        "html_url": "https://github.com/FortoGraphy/prism-download-manager",
+        "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+        "stargazers_count": 8876,
+        "language": "Rust",
+        "owner": {
+          "login": "FortoGraphy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/102880056?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "prism-download-manager",
+        "features": "A free, multi-platform download manager supporting up to 32 simultaneous connections and crash-safe resumes. It includes native browser integration and support for video, MP3, and torrent downloads.",
+        "applications": "An excellent replacement for proprietary download managers for users needing reliable, fast, and multi-format file management across various operating systems."
+      },
+      {
+        "rank": 12,
+        "name": "explainer-video",
+        "full_name": "doorlessai/explainer-video",
+        "html_url": "https://github.com/doorlessai/explainer-video",
+        "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+        "stargazers_count": 8636,
+        "language": "HTML",
+        "owner": {
+          "login": "doorlessai",
+          "avatar_url": "https://avatars.githubusercontent.com/u/368850227?v=4"
+        },
+        "license": {
+          "name": "MIT License",
+          "spdx_id": "MIT"
+        },
+        "translatedName": "explainer-video",
+        "features": "A collection of pure Three.js and Canvas code used to recreate the visual aesthetics of popular 3D explainer channels. It functions as a tool for coding agents like Claude Code to generate professional videos at zero AI video-generation cost.",
+        "applications": "Best for content creators and educators who want to produce high-end motion graphics and explainer videos using code instead of expensive AI video services."
       }
     ]
   }
